@@ -1,0 +1,2105 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>Admin Panel Layout</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <!-- Bootstrap 5 CSS -->
+    <link href="./assets/bootstrap/css/bootstrap.min.css" rel="stylesheet" />
+
+    <!-- Font Awesome (for icons) -->
+    <link
+      rel="stylesheet"
+      href="./assets/fontawesome/fontawesome-free-6.5.1-web/css/all.min.css"
+    />
+    <link rel="stylesheet" href="./assets/css/styles.css" />
+  </head>
+  <body>
+    <div class="layout-wrapper">
+      <!-- Sidebar -->
+      <aside class="sidebar">
+        <div class="sidebar-logo">
+          <i class="fa-solid fa-layer-group"></i>
+          <span class="brand-text">Admin Panel</span>
+        </div>
+
+        <nav class="sidebar-nav">
+          <!-- <div class="nav-section-title">Main</div> -->
+          <ul class="nav flex-column">
+            <li class="nav-item">
+              <a class="nav-link " href="#">
+                <i class="fa-solid fa-gauge-high"></i>
+                <span class="nav-label">Dashboard</span>
+              </a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link active" href="dsbcu_staff_details.html">
+                <i class="fa-solid fa-users"></i>
+                <span class="nav-label">DSBCU-Staff-Details</span>
+              </a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="dsbcu.html">
+                <i class="fa-solid fa-users"></i>
+                <span class="nav-label">DSBCU</span>
+              </a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="psbcs.html">
+                <i class="fa-solid fa-box-open"></i>
+                <span class="nav-label">PSBCS</span>
+              </a>
+            </li>
+
+            <!-- Loan -->
+            <li class="nav-item">
+              <a
+                class="nav-link"
+                data-bs-toggle="collapse"
+                href="#loanMenu"
+                aria-expanded="false"
+              >
+                <i class="fa-solid fa-hand-holding"></i>
+                <span class="nav-label">Loan Module</span>
+                <i class="fa-solid fa-chevron-down chevron-icon ms-auto"></i>
+              </a>
+
+              <ul
+                class="collapse nav flex-column submenu"
+                id="loanMenu"
+                data-bs-parent="#mainMenu"
+              >
+                <!-- Check Loan Demand -->
+                <li class="nav-item">
+                  <a
+                    class="nav-link d-flex align-items-center"
+                    data-bs-toggle="collapse"
+                    href="#CheckloanDemandt"
+                    aria-expanded="false"
+                  >
+                    <span class="nav-label">Check Loan Demand</span>
+                    <i
+                      class="fa-solid fa-chevron-down chevron-icon ms-auto"
+                    ></i>
+                  </a>
+
+                  <ul
+                    class="collapse nav flex-column submenu"
+                    id="CheckloanDemandt"
+                    data-bs-parent="#loanMenu"
+                  >
+                    <li class="nav-item">
+                      <a class="nav-link" href="check_ncdcd.html">NCDC</a>
+                    </li>
+                    <li class="nav-item">
+                      <a class="nav-link" href="check_group_lending.html"
+                        >Group lending
+                      </a>
+                    </li>
+                  </ul>
+                </li>
+
+                <!-- Loan Reports -->
+                <li class="nav-item">
+                  <a
+                    class="nav-link d-flex align-items-center"
+                    data-bs-toggle="collapse"
+                    href="#CalculateLoan"
+                    aria-expanded="false"
+                  >
+                    <span class="nav-label">Calculate Loan Demand</span>
+                    <i
+                      class="fa-solid fa-chevron-down chevron-icon ms-auto"
+                    ></i>
+                  </a>
+
+                  <ul
+                    class="collapse nav flex-column submenu"
+                    id="CalculateLoan"
+                    data-bs-parent="#loanMenu"
+                  >
+                    <li class="nav-item">
+                      <a class="nav-link" href="calculate_ncdc.html">NCDC</a>
+                    </li>
+                    <li class="nav-item">
+                      <a class="nav-link" href="calculate_group_lending.html"
+                        >Group lending
+                      </a>
+                    </li>
+                  </ul>
+                </li>
+              </ul>
+            </li>
+
+            <!-- Audit -->
+            <li class="nav-item">
+              <a
+                class="nav-link"
+                data-bs-toggle="collapse"
+                href="#Audit"
+                aria-expanded="false"
+              >
+                <i class="fa-regular fa-file-lines"></i>
+                <span class="nav-label">Audit Module</span>
+                <i class="fa-solid fa-chevron-down chevron-icon ms-auto"></i>
+              </a>
+
+              <ul
+                class="collapse nav flex-column submenu"
+                id="Audit"
+                data-bs-parent="#mainMenu"
+              >
+                <!--Audit DSBCU -->
+                <li class="nav-item">
+                  <a class="nav-link" href="audit_dsbcu.html"> DSBCU </a>
+                </li>
+
+                <!-- Audit PSBCS -->
+                <li class="nav-item">
+                  <a class="nav-link" href="audit_psbcs.html"> PSBCS </a>
+                </li>
+
+                
+              </ul>
+            </li>
+
+          <!-- State Financial -->
+            <li class="nav-item">
+              <a class="nav-link" href="state_financial.html">
+                <i class="fa-solid fa-indian-rupee-sign"></i>
+                <span class="nav-label">State Financial Transactions Module</span>
+              </a>
+            </li>
+          <!-- DSBCU Assets -->
+            <li class="nav-item">
+              <a class="nav-link" href="dsbcu_assets.html">
+              <i class="fa-solid fa-boxes-stacked"></i>
+                <span class="nav-label">DSBCU Assets</span>
+              </a>
+            </li>
+
+                   <!-- DSBCU Assets -->
+         
+            <li class="nav-item">
+              <a class="nav-link" href="dsbcu_accounts.html">
+                <i class="fa-solid fa-receipt"></i>
+                <span class="nav-label">DSBCU-Accounts </span>
+              </a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link " href="psbcs_accounts.html">
+               <i class="fa-solid fa-receipt"></i>
+                <span class="nav-label">PSBCS -Accounts </span>
+              </a>
+            </li>
+             <!-- Elections -->
+            <li class="nav-item">
+              <a
+                class="nav-link"
+                data-bs-toggle="collapse"
+                href="#elections"
+                aria-expanded="false"
+              >
+                <i class="fa-regular fa-file-lines"></i>
+                <span class="nav-label">Elections Module</span>
+                <i class="fa-solid fa-chevron-down chevron-icon ms-auto"></i>
+              </a>
+
+              <ul
+                class="collapse nav flex-column submenu"
+                id="elections"
+                data-bs-parent="#mainMenu"
+              >
+                <!--elections DSBCU -->
+                <li class="nav-item">
+                  <a class="nav-link" href="elections_dsbcu.html"> DSBCU Elections </a>
+                </li>
+
+                <!-- elections PSBCS -->
+                <li class="nav-item">
+                  <a class="nav-link" href="elections_psbcs.html"> PSBCS Elections </a>
+                </li>
+              </ul>
+            </li>
+
+          </ul>
+        </nav>
+
+        <!-- <div class="sidebar-footer">
+        <span class="footer-text">v1.0.0</span>
+        <span class="badge bg-secondary">Beta</span>
+      </div> -->
+      </aside>
+
+      <!-- Backdrop for mobile -->
+      <div class="sidebar-backdrop"></div>
+
+      <!-- Main area -->
+      <div class="main">
+        <!-- Header -->
+        <header class="main-header">
+          <button
+            id="sidebarToggle"
+            class="btn btn-outline-warning btn-sm btn-toggle-sidebar"
+            type="button"
+          >
+            <i class="fa-solid fa-bars"></i>
+          </button>
+
+          <div class="main-header-title ms-auto">
+            <div>ANDHRA PRADESH</div>
+            <div>SHEEP & GOAT DEVELOPMENT CO-OPERATIVE FEDERATION LIMITED</div>
+          </div>
+
+          <div class="main-header-right">
+            <button
+              class="btn btn-sm btn-outline-warning d-none d-md-inline-flex"
+            >
+              <i class="fa-regular fa-bell"></i>
+            </button>
+            <div class="dropdown">
+              <button
+                class="btn btn-sm btn-light d-inline-flex align-items-center"
+                data-bs-toggle="dropdown"
+                type="button"
+              >
+                <span class="avatar-circle me-2">A</span>
+                <span class="d-none d-sm-inline">Admin</span>
+                <i class="fa-solid fa-chevron-down ms-1 small"></i>
+              </button>
+              <ul class="dropdown-menu dropdown-menu-end">
+                <li>
+                  <a class="dropdown-item" href="#">
+                    <i class="fa-regular fa-user me-2"></i>Profile
+                  </a>
+                </li>
+                <li>
+                  <a class="dropdown-item" href="#">
+                    <i class="fa-solid fa-sliders me-2"></i>Settings
+                  </a>
+                </li>
+                <li><hr class="dropdown-divider" /></li>
+                <li>
+                  <a class="dropdown-item text-danger" href="./login.html">
+                    <i class="fa-solid fa-arrow-right-from-bracket me-2"></i
+                    >Logout
+                  </a>
+                </li>
+           
+            
+              </ul>
+            </div>
+          </div>
+        </header>
+
+        <!-- CONTENT -->
+        <main class="main-content">
+             
+            <section class="filter-card" aria-labelledby="filters">
+            <fieldset>
+              <legend id="filters">DSBCU (District Sheep Breeders Cooperative Societies):</legend>
+              <div class="card">
+                <div class="card-body">
+
+                    
+
+
+                    <div class="">
+                        <div class="sm_title">
+                            <h5>DSBCU Details</h5>
+                        </div>
+                    <div class="row">
+                        <div class="col-lg-12">
+                        <div class="row mb-3">
+                            
+                            <div class="col-lg-3 mb-2">
+                            <label for="" class="form-lable">Name</label>
+                            <input type="text" name="" id="" class="form-control" placeholder="Enter">
+                            </div>
+                            <div class="col-lg-3 mb-2">
+                            <label for="" class="form-lable">Registration No</label>
+                            <input type="text" name="" id="" class="form-control" placeholder="Enter">
+                            </div>
+                            
+                            <div class="col-lg-3 mb-2">
+                              <label for="" class="form-lable"
+                                >Date of Formation
+                              </label>
+                              <input
+                                type="date"
+                                class="form-control"
+                                placeholder="Enter"
+                              />
+                            </div>
+                            <div class="col-lg-3 mb-2">
+                              <label for="" class="form-lable">District </label>
+                              <select name="" id="" class="form-select">
+                                <option value="">xxxxx</option>
+                                <option value="">xxxxx</option>
+                                <option value="">xxxxx</option>
+                              </select>
+                            </div>
+                            <div class="col-lg-3 mb-2">
+                            <label for="" class="form-lable">TAN Number</label>
+                            <input type="text" name="" id="" class="form-control" placeholder="Enter">
+                            </div>
+                            <div class="col-lg-3 mb-2">
+                            <label for="" class="form-lable">PAN Number</label>
+                            <input type="text" name="" id="" class="form-control" placeholder="Enter">
+                            </div>
+
+                            <div class="col-lg-3">
+                                      <label for="" class="form-lable">Income Tax Return Filed
+                                      </label>
+                                      <div class="form-check d-flex gap-2 align-items-center">
+                                        <div class="form-check">
+                                          <input class="form-check-input" type="radio" name="itrFiled" id="itrYes">
+                                          <label class="form-check-label" for="checkDisabled">
+                                            Yes
+                                          </label>
+                                        </div>
+                                        <div class="form-check">
+                                          <input class="form-check-input" type="radio" name="itrFiled" id="itrNo">
+                                          <label class="form-check-label" for="checkCheckedDisabled">
+                                            No
+                                          </label>
+                                        </div>
+                                      </div>
+                            </div>
+
+                            <div class="col-lg-3 mb-2 d-none" id="reasonDiv">
+                                <label for="" class="form-lable"> Reason</label>
+                                <textarea type="text" rows="1" name="" id="" class="form-control" ></textarea>
+                            </div>
+                            
+
+
+
+
+                            <!-- <div class="col-lg-3 mb-2">
+                              <label for="" class="form-lable"
+                                >Certificate of Registration</label
+                              >
+                              <input
+                                type="file"
+                                class="form-control"
+                                placeholder="Enter"
+                              />
+                            </div> -->
+                        </div>
+
+
+
+                        
+                        </div>
+                        
+                    </div>
+                    </div>
+
+                    
+                   
+
+                     <div class="mt-4 text-center">
+                    <div class="">
+                      <hr>
+                    </div>
+                    <button type="button" class="btn btn-warning text-white">
+                      Submit
+                    </button>
+                  </div>
+                </div>
+              </div>
+              
+             
+              <!-- ======================================== -->
+              
+              
+              <div class="">
+              <legend id="filters" style="margin-top: 15px;">DSBCU Staffing pattern</legend>
+              </div>
+              <div class="card">
+                
+                <div class="card-body">
+
+                    
+
+
+                    <div class="">
+                        <div class="sm_title">
+                            <h5>Executive Director(ED)</h5>
+                    </div>
+                    <div class="row">
+                        <div class="col-lg-12">
+                        <div class="row mb-3">
+                            
+                            <div class="col-lg-3 mb-2">
+                            <label for="" class="form-lable">Name</label>
+                            <input type="text" name="" id="" class="form-control" placeholder="Enter">
+                            </div>
+                            <div class="col-lg-3 mb-2">
+                            <label for="" class="form-lable">Mobile Number</label>
+                            <input type="text" name="" id="" class="form-control" placeholder="Enter">
+                            </div>
+                            <div class="col-lg-3 mb-2">
+                            <label for="" class="form-lable">Email-ID </label>
+                            <input type="text" name="" id="" class="form-control" placeholder="Enter">
+                            </div>
+                            <div class="col-lg-3 mb-2">
+                            <label for="" class="form-lable">Joining Date </label>
+                            <input type="text" name="" id="" class="form-control" placeholder="Enter">
+                            </div>
+                            <div class="col-lg-3 mb-2">
+                              <label for="" class="form-lable"
+                                >Proceedings</label
+                              >
+                              <input
+                                type="file"
+                                class="form-control"
+                                placeholder="Enter"
+                              />
+                            </div>
+                        </div>
+
+
+
+                        
+                        </div>
+                        
+                    </div>
+                    </div>
+
+                    <div class="">
+                      <hr>
+                    </div>
+                    
+                    <div class="">
+                        <div class="sm_title">
+                            <h5>Veterinary Assistant Surgeon (VAS) </h5>
+                    </div>
+                    <div class="row">
+                        <div class="col-lg-12">
+                        <div class="row mb-3">
+                            
+                            <div class="col-lg-3 mb-2">
+                            <label for="" class="form-lable">Name</label>
+                            <input type="text" name="" id="" class="form-control" placeholder="Enter">
+                            </div>
+                            <div class="col-lg-3 mb-2">
+                            <label for="" class="form-lable">Mobile Number</label>
+                            <input type="text" name="" id="" class="form-control" placeholder="Enter">
+                            </div>
+                            <div class="col-lg-3 mb-2">
+                            <label for="" class="form-lable">Email-ID </label>
+                            <input type="text" name="" id="" class="form-control" placeholder="Enter">
+                            </div>
+                            <div class="col-lg-3 mb-2">
+                            <label for="" class="form-lable">Joining Date </label>
+                            <input type="text" name="" id="" class="form-control" placeholder="Enter">
+                            </div>
+                            <div class="col-lg-3 mb-2">
+                              <label for="" class="form-lable"
+                                >Proceedings</label
+                              >
+                              <input
+                                type="file"
+                                class="form-control"
+                                placeholder="Enter"
+                              />
+                            </div>
+                        </div>
+
+                        
+
+
+                        
+                        </div>
+                        
+                    </div>
+                    </div>
+
+
+                    <div class="">
+                      <hr>
+                    </div>
+                    
+                    <div class="">
+                        <div class="sm_title">
+                            <h5>Other Staff details </h5>
+                    </div>
+                    <div class="row">
+                      <div id="otherStaffContainer">
+                      <div class="col-lg-12">
+                        <div class="row mb-3 staff-row">
+                            <div class="col-lg-3 mb-2">
+                        <label class="form-label"
+                          >Designation</label
+                        >
+                        <select name="" id="" class="form-select">
+                          <option value="">Select</option>
+                          <option value="">DEO</option>
+                          <option value="">Senior Assistant</option>
+                          <option value="">Typist</option>
+                          <option value="">OS</option>
+                        </select>
+                      </div>
+                            
+                            <div class="col-lg-3 mb-2">
+                            <label for="" class="form-lable">Name</label>
+                            <input type="text" name="" id="" class="form-control" placeholder="Enter">
+                            </div>
+                            <div class="col-lg-3 mb-2">
+                            <label for="" class="form-lable">Mobile Number</label>
+                            <input type="text" name="" id="" class="form-control" placeholder="Enter">
+                            </div>
+                            <div class="col-lg-3 mb-2">
+                            <label for="" class="form-lable">Email-ID </label>
+                            <input type="text" name="" id="" class="form-control" placeholder="Enter">
+                            </div>
+                            <div class="col-lg-3 mb-2">
+                            <label for="" class="form-lable">Joining Date </label>
+                            <input type="text" name="" id="" class="form-control" placeholder="Enter">
+                            </div>
+                            <div class="col-lg-3 mb-2">
+                              <label for="" class="form-lable"
+                                >Proceedings</label
+                              >
+                              <input
+                                type="file"
+                                class="form-control"
+                                placeholder="Enter"
+                              />
+                            </div>
+                            <div class="col-lg-2 mt-4">
+                                           <div class="d-flex gap-2 justify-content-end align-items-center">
+                                          <button class="btn btn-sm btn-success addRow">
+                                            +
+                                          </button>
+                                          <button class="btn btn-sm btn-danger removeRow">-</button>
+                                        </div>
+                          </div>
+                        </div>
+                        
+                        
+
+
+                        
+                        </div>
+                        </div>
+                        
+                    </div>
+                    </div>
+
+                   
+
+                     <div class="mt-4 text-center">
+                    <div class="">
+                      <hr>
+                    </div>
+                    <button type="button" class="btn btn-warning text-white">
+                      Submit
+                    </button>
+                  </div>
+                </div>
+              </div>
+              <!-- ======================================== -->
+              
+              <div class="">
+                <legend id="filters" style="margin-top: 15px;">DSBCU-Elections</legend>
+              </div>
+
+              <div class="card">
+                <div class="card-body">
+
+                  <div class="mt-4">
+                    <div class="sm_title">
+                      <h5>Elections Details</h5>
+                    </div>
+
+                    <!-- RADIO ROW (ALWAYS VISIBLE) -->
+                    <div class="row">
+                      <div class="col-lg-3 mb-2">
+                        <label for="" class="form-lable">
+                          Election Conducted (Yes / No)
+                        </label>
+                        <div class="form-check d-flex gap-2 align-items-center">
+                          <div class="form-check">
+                            <input
+                              class="form-check-input"
+                              type="radio"
+                              name="electionStatus"
+                              id="electionYes"
+                              checked
+                            />
+                            <label class="form-check-label">Yes</label>
+                          </div>
+                          <div class="form-check">
+                            <input
+                              class="form-check-input"
+                              type="radio"
+                              name="electionStatus"
+                              id="electionNo"
+                            />
+                            <label class="form-check-label">No</label>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+
+                    <!-- YES SECTION : ELECTION DATES -->
+                    <div id="electionYesSection">
+                      <div class="row">
+                        <div class="col-lg-3 mb-2">
+                          <label class="form-label">Date of Elections conducted</label>
+                          <input type="date" class="form-control" />
+                        </div>
+
+                        <div class="col-lg-3 mb-2">
+                          <label class="form-label">Tenure (From)</label>
+                          <input type="date" class="form-control" />
+                        </div>
+
+                        <div class="col-lg-3 mb-2">
+                          <label class="form-label">Tenure (To)</label>
+                          <input type="date" class="form-control" />
+                        </div>
+
+                        <div class="col-lg-3 mb-2">
+                          <label class="form-label">Due Date for next elections</label>
+                          <input type="date" class="form-control" />
+                        </div>
+                      </div>
+                    </div>
+
+                    <!-- MANAGING COMMITTEE (YES ONLY) -->
+                    <div id="managingCommitteeSection">
+                      <div class="">
+                        <hr />
+                      </div>
+
+                      <div class="sm_title2">
+                        <h5>Managing Committee</h5>
+                      </div>
+                      <div id="managingCommitteeContainer">
+                      <div class="row managing-row">
+                        <div class="col-lg-3 mb-2">
+                          <label class="form-label">Designation</label>
+                          <select class="form-select">
+                            <option value="">Select</option>
+                            <option value="">President</option>
+                            <option value="">Vice-President</option>
+                            <option value="">Commitee-Member</option>
+                          </select>
+                        </div>
+
+                        <div class="col-lg-3 mb-2">
+                          <label class="form-label">Name</label>
+                          <input type="text" class="form-control" />
+                        </div>
+
+                        <div class="col-lg-3 mb-2">
+                          <label class="form-label">Mobile No.</label>
+                          <input type="text" class="form-control" />
+                        </div>
+
+                        <div class="col-lg-2 mt-lg-4">
+                          <div class="d-flex mt-2 gap-2 align-items-center">
+                            <button class="btn btn-sm btn-success addManagingRow">+</button>
+                            <button class="btn btn-sm btn-danger removeManagingRow">-</button>
+                          </div>
+                        </div>
+                      </div>
+                      </div>
+                    </div>
+
+                    <!-- NO SECTION : PIC DETAILS -->
+                    <div id="electionNoSection">
+                      <div class="row">
+                        <div class="col-lg-3 mb-2">
+                          <label class="form-label">PIC Name</label>
+                          <input type="text" class="form-control" />
+                        </div>
+
+                        <div class="col-lg-3 mb-2">
+                          <label for="" class="form-lable">Designation</label>
+                          <select class="form-select">
+                            <option value="">Select</option>
+                            <option value="">xxxxx</option>
+                          </select>
+                        </div>
+
+                        <div class="col-lg-3 mb-2">
+                          <label class="form-label">Mobile No.</label>
+                          <input type="text" class="form-control" />
+                        </div>
+
+                        <div class="col-lg-3 mb-2">
+                          <label class="form-label">Tenure (From)</label>
+                          <input type="date" class="form-control" />
+                        </div>
+
+                        <div class="col-lg-3 mb-2">
+                          <label class="form-label">Tenure (To)</label>
+                          <input type="date" class="form-control" />
+                        </div>
+
+                        <div class="col-lg-3 mb-2">
+                          <label class="form-label">
+                            Proceeding/G.O <span class="text-danger">*</span>
+                          </label>
+                          <input type="file" class="form-control" />
+                        </div>
+
+                        <div class="col-lg-6 mb-2">
+                          <label class="form-label">
+                            Reason for non-conducting of elections
+                            <span class="text-danger">*</span>
+                          </label>
+                          <textarea rows="1" class="form-control"></textarea>
+                        </div>
+                      </div>
+                    </div>
+
+                  </div>
+                </div>
+              </div>
+              <!-- ============================================================== -->
+               <div class="">
+              <legend id="filters" style="margin-top: 15px;">DSBCU Registers</legend>
+              </div>
+
+              
+              
+              <div class="card">
+                <div class="mt-4">
+                    
+                <div class="card-body">
+                  <div class="sm_title">
+                      <h5>Registers maintained by DSBCU</h5>
+                  </div>
+                  <!-- INSPECTION REGISTER -->
+                    <div class="row">
+                     
+
+                      <div class="col-lg-6 mb-2">
+                      <div class="sm_title2">
+                        <h5>1.Inspection register</h5>
+                      </div>
+                        <label class="form-lable">Updated or Not</label>
+
+                        <div class="form-check d-flex gap-2 align-items-center">
+                          <div class="form-check">
+                            <input
+                              class="form-check-input"
+                              type="radio"
+                              name="inspectionStatus"
+                              id="inspectionYes"
+                              checked
+                            />
+                            <label class="form-check-label">Yes</label>
+                          </div>
+
+                          <div class="form-check">
+                            <input
+                              class="form-check-input"
+                              type="radio"
+                              name="inspectionStatus"
+                              id="inspectionNo"
+                            />
+                            <label class="form-check-label">No</label>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+
+                    <!-- NO SECTION -->
+                    <div id="inspectionNoSection" class="d-none">
+
+                      <div class="row align-items-end">
+
+                        <!-- Last Date of Updation -->
+                        <div class="col-lg-3 mb-2">
+                          <label class="form-lable">Last Date of Updation</label>
+                          <input type="date" class="form-control" />
+                        </div>
+
+                        <!-- Reason for Not Updating -->
+                        <div class="col-lg-9 mb-2">
+                          <label class="form-lable">Reason for Not Updating</label>
+                          <textarea rows="1" class="form-control"></textarea>
+                        </div>
+
+                      </div>
+
+                    </div>
+
+                    <!-- Sheep & Goat Census Register-->
+                    <div class="row mt-3">
+                    <div class="col-lg-6 mb-2">
+                      <div class="sm_title2">
+                        <h5>2. Sheep & Goat Census Register</h5>
+                      </div>
+
+                      <label class="form-lable">Updated or Not</label>
+                      <div class="form-check d-flex gap-2 align-items-center">
+                        <div class="form-check">
+                          <input class="form-check-input" type="radio"
+                                name="censusStatus" id="censusYes" checked />
+                          <label class="form-check-label">Yes</label>
+                        </div>
+
+                        <div class="form-check">
+                          <input class="form-check-input" type="radio"
+                                name="censusStatus" id="censusNo" />
+                          <label class="form-check-label">No</label>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+
+                  <div id="censusNoSection" class="d-none">
+                    <div class="row align-items-end">
+                      <div class="col-lg-3 mb-2">
+                        <label class="form-lable">Last Date of Updation</label>
+                        <input type="date" class="form-control" />
+                      </div>
+                      <div class="col-lg-9 mb-2">
+                        <label class="form-lable">Reason for Not Updating</label>
+                        <textarea rows="1" class="form-control"></textarea>
+                      </div>
+                    </div>
+                  </div>
+
+                  <!-- Managing committee meeting register-->
+                    <div class="row mt-3">
+                    <div class="col-lg-6 mb-2">
+                      <div class="sm_title2">
+                        <h5>3. Managing committee meeting register</h5>
+                      </div>
+
+                      <label class="form-lable">Updated or Not</label>
+                      <div class="form-check d-flex gap-2 align-items-center">
+                        <div class="form-check">
+                          <input class="form-check-input" type="radio"
+                                name="mcmStatus" id="mcmYes" checked />
+                          <label class="form-check-label">Yes</label>
+                        </div>
+
+                        <div class="form-check">
+                          <input class="form-check-input" type="radio"
+                                name="mcmStatus" id="mcmNo" />
+                          <label class="form-check-label">No</label>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+
+                  <div id="mcmNoSection" class="d-none">
+                    <div class="row align-items-end">
+                      <div class="col-lg-3 mb-2">
+                        <label class="form-lable">Last Date of Updation</label>
+                        <input type="date" class="form-control" />
+                      </div>
+                      <div class="col-lg-9 mb-2">
+                        <label class="form-lable">Reason for Not Updating</label>
+                        <textarea rows="1" class="form-control"></textarea>
+                      </div>
+                    </div>
+                  </div>  
+
+                  <!-- Insurance register -->
+                    <div class="row mt-3">
+                    <div class="col-lg-6 mb-2">
+                      <div class="sm_title2">
+                        <h5>4. Insurance register </h5>
+                      </div>
+
+                      <label class="form-lable">Updated or Not</label>
+                      <div class="form-check d-flex gap-2 align-items-center">
+                        <div class="form-check">
+                          <input class="form-check-input" type="radio"
+                                name="insuranceStatus" id="insuranceYes" checked />
+                          <label class="form-check-label">Yes</label>
+                        </div>
+
+                        <div class="form-check">
+                          <input class="form-check-input" type="radio"
+                                name="insuranceStatus" id="insuranceNo" />
+                          <label class="form-check-label">No</label>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+
+                  <div id="insuranceNoSection" class="d-none">
+                    <div class="row align-items-end">
+                      <div class="col-lg-3 mb-2">
+                        <label class="form-lable">Last Date of Updation</label>
+                        <input type="date" class="form-control" />
+                      </div>
+                      <div class="col-lg-9 mb-2">
+                        <label class="form-lable">Reason for Not Updating</label>
+                        <textarea rows="1" class="form-control"></textarea>
+                      </div>
+                    </div>
+                  </div>
+                  <!-- Cash book -->
+                    <div class="row mt-3">
+                    <div class="col-lg-6 mb-2">
+                      <div class="sm_title2">
+                        <h5>5. Cash book </h5>
+                      </div>
+
+                      <label class="form-lable">Updated or Not</label>
+                      <div class="form-check d-flex gap-2 align-items-center">
+                        <div class="form-check">
+                          <input class="form-check-input" type="radio"
+                                name="cashBookStatus" id="cashBookYes" checked />
+                          <label class="form-check-label">Yes</label>
+                        </div>
+
+                        <div class="form-check">
+                          <input class="form-check-input" type="radio"
+                                name="cashBookStatus" id="cashBookNo" />
+                          <label class="form-check-label">No</label>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+
+                  <div id="cashBookNoSection" class="d-none">
+                    <div class="row align-items-end">
+                      <div class="col-lg-3 mb-2">
+                        <label class="form-lable">Last Date of Updation</label>
+                        <input type="date" class="form-control" />
+                      </div>
+                      <div class="col-lg-9 mb-2">
+                        <label class="form-lable">Reason for Not Updating</label>
+                        <textarea rows="1" class="form-control"></textarea>
+                      </div>
+                    </div>
+                  </div>
+                  <!-- General body meeting register -->
+                    <div class="row mt-3">
+                    <div class="col-lg-6 mb-2">
+                      <div class="sm_title2">
+                        <h5>6. General body meeting register </h5>
+                      </div>
+
+                      <label class="form-lable">Updated or Not</label>
+                      <div class="form-check d-flex gap-2 align-items-center">
+                        <div class="form-check">
+                          <input class="form-check-input" type="radio"
+                                name="gbmStatus" id="gbmYes" checked />
+                          <label class="form-check-label">Yes</label>
+                        </div>
+
+                        <div class="form-check">
+                          <input class="form-check-input" type="radio"
+                                name="gbmStatus" id="gbmNo" />
+                          <label class="form-check-label">No</label>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+
+                  <div id="gbmNoSection" class="d-none">
+                    <div class="row align-items-end">
+                      <div class="col-lg-3 mb-2">
+                        <label class="form-lable">Last Date of Updation</label>
+                        <input type="date" class="form-control" />
+                      </div>
+                      <div class="col-lg-9 mb-2">
+                        <label class="form-lable">Reason for Not Updating</label>
+                        <textarea rows="1" class="form-control"></textarea>
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="mb-3 mt-3">
+                                      <!-- <label for="" class="form-lable">
+                                      </label> -->
+                                      <div class="form-check ">
+                                        <div class="row">
+                
+                                          <div class="col-lg-3">
+                                             <div class="form-check ">
+                                              <input class="form-check-input" type="checkbox" value="" id="checkCheckedDisabled">
+                                              <label class="form-check-label" for="checkCheckedDisabled">
+                                               Share capital register
+                                              </label>
+                                            </div>
+                                          </div>
+                                          <div class="col-lg-3">
+                                             <div class="form-check ">
+                                              <input class="form-check-input" type="checkbox" value="" id="checkCheckedDisabled">
+                                              <label class="form-check-label" for="checkCheckedDisabled">
+                                              List of societies register
+                                              </label>
+                                            </div>
+                                          </div>
+                                          <div class="col-lg-3">
+                                             <div class="form-check ">
+                                              <input class="form-check-input" type="checkbox" value="" id="checkCheckedDisabled">
+                                              <label class="form-check-label" for="checkCheckedDisabled">
+                                              Processing fee register
+                                              </label>
+                                            </div>
+                                          </div>
+                                          <div class="col-lg-3">
+                                             <div class="form-check ">
+                                              <input class="form-check-input" type="checkbox" value="" id="checkCheckedDisabled">
+                                              <label class="form-check-label" for="checkCheckedDisabled">
+                                              Admission register
+                                              </label>
+                                            </div>
+                                          </div>
+                                          
+                                          <div class="col-lg-3">
+                                             <div class="form-check ">
+                                              <input class="form-check-input" type="checkbox" value="" id="checkCheckedDisabled">
+                                              <label class="form-check-label" for="checkCheckedDisabled">
+                                              New society’s formation register
+                                              </label>
+                                            </div>
+                                          </div>
+                                          <div class="col-lg-3">
+                                             <div class="form-check ">
+                                              <input class="form-check-input" type="checkbox" value="" id="checkCheckedDisabled">
+                                              <label class="form-check-label" for="checkCheckedDisabled">
+                                              NCDC loan disbursement register
+                                              </label>
+                                            </div>
+                                          </div>
+                                          <div class="col-lg-3">
+                                             <div class="form-check ">
+                                              <input class="form-check-input" type="checkbox" value="" id="checkCheckedDisabled">
+                                              <label class="form-check-label" for="checkCheckedDisabled">
+                                              NCDC scheme register
+                                              </label>
+                                            </div>
+                                          </div>
+                                          <div class="col-lg-3">
+                                             <div class="form-check ">
+                                              <input class="form-check-input" type="checkbox" value="" id="checkCheckedDisabled">
+                                              <label class="form-check-label" for="checkCheckedDisabled">
+                                              Mortgage register
+                                              </label>
+                                            </div>
+                                          </div>
+                                          <div class="col-lg-3">
+                                             <div class="form-check ">
+                                              <input class="form-check-input" type="checkbox" value="" id="checkCheckedDisabled">
+                                              <label class="form-check-label" for="checkCheckedDisabled">
+                                              Federation Register
+                                              </label>
+                                            </div>
+                                          </div>
+                                          
+                                          <div class="col-lg-3">
+                                             <div class="form-check ">
+                                              <input class="form-check-input" type="checkbox" value="" id="checkCheckedDisabled">
+                                              <label class="form-check-label" for="checkCheckedDisabled">
+                                              Group lending Scheme register
+                                              </label>
+                                            </div>
+                                          </div>
+                                          <div class="col-lg-3">
+                                             <div class="form-check ">
+                                              <input class="form-check-input" type="checkbox" value="" id="checkCheckedDisabled">
+                                              <label class="form-check-label" for="checkCheckedDisabled">
+                                             Group lending disbursement and repayment register
+                                              </label>
+                                            </div>
+                                          </div>
+                                          <div class="col-lg-3">
+                                             <div class="form-check ">
+                                              <input class="form-check-input" type="checkbox" value="" id="checkCheckedDisabled">
+                                              <label class="form-check-label" for="checkCheckedDisabled">
+                                               NLM Training register
+                                              </label>
+                                            </div>
+                                          </div>
+                                          <div class="col-lg-3">
+                                             <div class="form-check ">
+                                              <input class="form-check-input" type="checkbox" value="" id="checkCheckedDisabled">
+                                              <label class="form-check-label" for="checkCheckedDisabled">
+                                               Central stock register
+                                              </label>
+                                            </div>
+                                          </div>
+                                          <!-- <div class="col-lg-3">
+                                             <div class="form-check ">
+                                              <input class="form-check-input" type="checkbox" value="" id="checkCheckedDisabled">
+                                              <label class="form-check-label" for="checkCheckedDisabled">
+                                               Jurisdiction Map
+                                              </label>
+                                            </div>
+                                          </div> -->
+                                          <div class="col-lg-3">
+                                             <div class="form-check ">
+                                              <input class="form-check-input" type="checkbox" value="" id="checkCheckedDisabled">
+                                              <label class="form-check-label" for="checkCheckedDisabled">
+                                               Furniture& Stationary register
+                                              </label>
+                                            </div>
+                                          </div>
+
+                                        </div>
+                                        
+                                       
+                                      </div>
+                    </div>
+                
+                  
+
+
+
+                
+
+
+              </div>
+              </div>
+              </div>
+              <!-- ============================================================== -->
+              <div class="">
+              <legend id="filters" style="margin-top: 15px;">Bank Details Of DSBCU</legend>
+              </div>
+
+              
+              
+              <div class="card">
+                
+                    
+               <div class="card-body">
+                    <div class="sm_title">
+                      <h5>Bank details</h5>
+                    </div>
+
+                    <!-- ✅ Container for multiple rows -->
+                    <div id="bankDetailsContainer">
+
+                      <!-- ✅ One bank row -->
+                      <div class="row bank-row">
+                        <div class="col-lg-3 mb-2">
+                          <label class="form-lable">Bank Account No</label>
+                          <input type="text" class="form-control" placeholder="Enter">
+                        </div>
+
+                        <div class="col-lg-3 mb-2">
+                          <label class="form-lable">IFSC code</label>
+                          <input type="text" class="form-control" placeholder="Enter">
+                        </div>
+
+                        <div class="col-lg-3 mb-2">
+                          <label class="form-lable">Account Holder Name</label>
+                          <input type="text" class="form-control" placeholder="Enter">
+                        </div>
+
+                        <div class="col-lg-3 mb-2">
+                          <label class="form-lable">Bank Name</label>
+                          <input type="text" class="form-control" placeholder="Enter">
+                        </div>
+
+                        <div class="col-lg-3 mb-2">
+                          <label class="form-lable">Branch Name</label>
+                          <input type="text" class="form-control" placeholder="Enter">
+                        </div>
+
+                        <div class="col-lg-3 mb-2">
+                          <label class="form-lable">Type</label>
+                          <select class="form-select">
+                            <option value="">Select</option>
+                            <option value="Current">Current</option>
+                            <option value="Savings">Savings</option>
+                          </select>
+                        </div>
+
+                        <div class="col-lg-3 mb-2">
+                          <label class="form-lable">Proof</label>
+                          <input type="file" class="form-control">
+                        </div>
+
+                        <div class="col-lg-2 mt-4">
+                          <div class="d-flex gap-2 justify-content-end align-items-center">
+                            <!-- ✅ type="button" is IMPORTANT -->
+                            <button type="button" class="btn btn-sm btn-success" onclick="addBankRow()">+</button>
+                            <button type="button" class="btn btn-sm btn-danger" onclick="removeBankRow(this)">-</button>
+                          </div>
+                        </div>
+                      </div>
+
+                    </div>
+                  </div>
+
+
+              </div>
+
+              <!-- =================================================================================== -->
+
+              <div class="">
+              <legend id="filters" style="margin-top: 15px;">Financial Details Of DSBCU</legend>
+              </div>
+
+              <!-- ================= FINANCIAL YEAR LIST ================= -->
+              <div class="card mb-3">
+                <div class="card-body">
+                  <div class="d-flex justify-content-between">
+                    <!-- <h5>Financial Years</h5> -->
+                    <button class="btn btn-primary btn-sm" onclick="openFinancialYearForm()">+ Add Financial Year</button>
+                  </div>
+
+                  <table class="table table-bordered mt-2">
+                    <thead class="table-warning">
+                      <tr>
+                        <th>Financial Year</th>
+                        <th>Bank Account</th>
+                        <th>Opening Balance</th>
+                        <th>Closing Balance</th>
+                        <th>Status</th>
+                      </tr>
+                    </thead>
+                    <tbody id="financialYearTable"></tbody>
+                  </table>
+                </div>
+              </div>
+
+              <!-- ================= STAGE 1 ================= -->
+              <div class="card d-none mb-3" id="financialYearForm">
+                <div class="card-body">
+                  <h5> Financial Year Setup</h5>
+
+                  <div class="row">
+                    <div class="col-md-3 mb-2">
+                      <label>Financial Year</label>
+                      <select id="financialYear" class="form-control" onchange="onYearOrBankChange()">
+                        <option value="">Select</option>
+                        <option>2022-23</option>
+                        <option>2023-24</option>
+                        <option>2024-25</option>
+                      </select>
+                    </div>
+
+                    <div class="col-md-3 mb-2">
+                      <label>Bank Account</label>
+                      <select id="bankAccount" class="form-control" onchange="onYearOrBankChange()">
+                        <option value="">Select</option>
+                        <option>SBI - 1234</option>
+                        <option>APGB - 5678</option>
+                      </select>
+                    </div>
+
+                    <div class="col-md-3 mb-2">
+                      <label>Opening Balance</label>
+                      <input type="number" id="openingBalance" class="form-control">
+                    </div>
+
+                    <div class="col-md-3 mb-2">
+                      <label>Accrued Interest</label>
+                      <input type="number" id="accruedInterest" class="form-control" value="0">
+                    </div>
+                  </div>
+
+                  <div class="text-end">
+                    <button class="btn btn-secondary btn-sm" onclick="cancelForm()">Cancel</button>
+                    <button class="btn btn-success btn-sm" onclick="saveFinancialYear()">Save</button>
+                  </div>
+                </div>
+              </div>
+
+              <!-- ================= STAGE 2 ================= -->
+              <div class="card mb-3">
+                <div class="card-body">
+                  <h5> Funds Received</h5>
+
+                  <div class="row">
+                    <div class="col-md-3 mb-2">
+                      <label>Financial Year</label>
+                      <select id="receiptYear" class="form-control" onchange="loadReceiptBanks()"></select>
+                    </div>
+                    <div class="col-md-3 mb-2">
+                      <label>Bank Account</label>
+                      <select id="receiptBank" class="form-control">
+                        <option value="">Select</option>
+                      </select>
+                    </div>
+                    <div class="col-md-3 mb-2">
+                      <label>Type</label>
+                      <select id="receiptType" class="form-control">
+                        <option>Loan from Federation</option>
+                        <option>Interest Received</option>
+                        <option>Share Capital</option>
+                      </select>
+                    </div>
+                    <div class="col-md-3 mb-2">
+                      <label>Amount(in Rupees)</label>
+                      <input type="number" id="receiptAmount" class="form-control">
+                    </div>
+                  </div>
+
+                  <button class="btn btn-success btn-sm" onclick="addReceipt()">Add Receipt</button>
+                  <table class="table table-bordered table-sm mt-2">
+                    <thead><tr><th>Bank</th><th>Type</th><th>Amount</th></tr></thead>
+                    <tbody id="receiptTable"></tbody>
+                  </table>
+                </div>
+              </div>
+
+              <!-- ================= STAGE 3 ================= -->
+              <div class="card mb-3">
+                <div class="card-body">
+                  <h5> Utilization</h5>
+
+                  <div class="row">
+                    <div class="col-md-3 mb-2">
+                      <label>Financial Year</label>
+                      <select id="utilYear" class="form-control" onchange="loadUtilBanks()"></select>
+                    </div>
+                    <div class="col-md-3 mb-2">
+                      <label>Bank Account</label>
+                      <select id="utilBank" class="form-control"></select>
+                    </div>
+                    <div class="col-md-3 mb-2">
+                      <label>Type</label>
+                      <select id="utilType" class="form-control">
+                        <option>Loan Disbursed</option>
+                        <option>Loan Repayment to Federation</option>
+                        <option>Administrative Expenses</option>
+                        
+                      </select>
+                    </div>
+                    <div class="col-md-3 mb-2">
+                      <label>Amount (in Rupees)</label>
+                      <input type="number" id="utilAmount" class="form-control">
+                    </div>
+                  </div>
+
+                  <button class="btn btn-danger btn-sm" onclick="addUtilization()">Add Utilization</button>
+                  <table class="table table-bordered table-sm mt-2">
+                    <thead><tr><th>Bank</th><th>Type</th><th>Amount</th></tr></thead>
+                    <tbody id="utilTable"></tbody>
+                  </table>
+                </div>
+              </div>
+
+              <!-- ================= STAGE 4 ================= -->
+               
+              <div class="card mb-3">
+                <div class="card-body">
+                  <h5> Fixed Deposit (FD) Details</h5>
+
+                  <div class="row">
+                    <div class="col-md-3 mb-2">
+                      <label>Financial Year</label>
+                      <select id="fdYear" class="form-control" onchange="loadFDBanks()">
+                        <option value="">Select</option>
+                      </select>
+                    </div>
+
+                    <div class="col-md-3 mb-2">
+                      <label>Bank Account</label>
+                      <select id="fdBank" class="form-control">
+                        <option value="">Select</option>
+                      </select>
+                    </div>
+
+                    <div class="col-md-3 mb-2">
+                      <label>FD Amount</label>
+                      <input type="number" id="fdAmount" class="form-control">
+                    </div>
+
+                    <div class="col-md-3 mb-2">
+                      <label>FD Interest Rate (%)</label>
+                      <input type="number" id="fdRate" class="form-control">
+                    </div>
+
+                    <div class="col-md-3 mb-2">
+                      <label>FD Start Date</label>
+                      <input type="date" id="fdStartDate" class="form-control">
+                    </div>
+
+                    <div class="col-md-3 mb-2">
+                      <label>FD Maturity Date</label>
+                      <input type="date" id="fdMaturityDate" class="form-control">
+                    </div>
+
+                    <div class="col-md-3 mb-2">
+                      <label>FD Status</label>
+                      <select id="fdStatus" class="form-control">
+                        <option>Active</option>
+                        <option>Matured</option>
+                        <option>Encashed</option>
+                      </select>
+                    </div>
+
+                    <div class="col-md-3 mb-2">
+                      <label>FD Encashed Amount</label>
+                      <input type="number" id="fdEncashedAmount" class="form-control">
+                    </div>
+                  </div>
+
+                  <button class="btn btn-info btn-sm" onclick="addFD()">Add FD</button>
+
+                  <table class="table table-bordered table-sm mt-3">
+                    <thead class="table-light">
+                      <tr>
+                        <th>Bank</th>
+                        <th>FD Amount</th>
+                        <th>Status</th>
+                        <th>Maturity Date</th>
+                        <th>Encashed Amount</th>
+                      </tr>
+                    </thead>
+                    <tbody id="fdTable"></tbody>
+                  </table>
+                </div>
+              </div>
+
+              <!-- ================= STAGE 5 ================= -->
+              <div class="card">
+                <div class="card-body">
+                  <h5> Closing Summary</h5>
+
+                  <!-- ACCOUNT SELECTION FOR CLOSING SUMMARY -->
+                            <div class="row mb-3">
+
+                              <div class="col-lg-6 mb-2">
+                                <label class="form-lable">Account for Closing Summary</label>
+                                <select class="form-select">
+                                  <option value="">Select Account</option>
+
+                                  <!-- Example format: Bank Name – Last 4 digits -->
+                                  <option value="1">SBI – 4321</option>
+                                  <option value="2">HDFC – 8890</option>
+                                  <option value="3">APGB – 1207</option>
+                                  <option value="4">Union Bank – 5566</option>
+                                </select>
+                              </div>
+
+                             <div class="col-lg-6 mb-2">
+                              <label class="form-lable">Financial Year</label>
+                              <select class="form-control" id="financialYear">
+                                <option value="">Select</option>
+                                <option value="2023-24">2023–24</option>
+                                <option value="2024-25" selected>2024–25</option>
+                                <option value="2025-26">2025–26</option>
+                              </select>
+                            </div>
+
+                            </div>
+
+                  <table class="table table-bordered">
+                    <tr><th>Bank Account</th><td id="summaryBank">-</td></tr>
+                    <tr>
+                      <th>Opening Balance</th>
+                      <td id="summaryOpeningBalance">0</td>
+                    </tr>
+                    <tr><th>Total Fund Received</th><td id="totalReceived">0</td></tr>
+                    <tr><th>Total Fund Utilized</th><td id="totalUtilized">0</td></tr>
+                    <tr class="table-success"><th>Closing Balance</th><td id="closingBalance">0</td></tr>
+                  </table>
+
+                  <button class="btn btn-warning btn-sm" onclick="closeAccount()">Close Account</button>
+                </div>
+              </div>
+              <!-- ===================================== -->
+
+              <div class="">
+              <legend id="filters" style="margin-top:15px; margin-bottom:15px;">
+                Loan Details Of DSBCU
+              </legend>
+
+              
+              <div class="container my-4">
+                <!-- ================= ALL NCDC LOANS CONTAINER ================= -->
+                <div id="ncdcLoanMainContainer">
+                  <h4 class="mb-3">NCDC Loan Details</h4>
+
+                  <!-- ================= SINGLE NCDC LOAN BLOCK ================= -->
+                  <div class="card mb-4 ncdc-main-loan">
+                    <div class="card-body">
+
+                      <!-- ===== HEADER ===== -->
+                      <div class="d-flex justify-content-between align-items-center mb-2">
+                        <h5 class="text-primary">NCDC Loan</h5>
+                        <div>
+                          <button type="button" class="btn btn-sm btn-success"
+                            onclick="addNcdcLoan()">+ Add NCDC Loan</button>
+                          <button type="button" class="btn btn-sm btn-danger"
+                            onclick="removeNcdcLoan(this)">Remove</button>
+                        </div>
+                      </div>
+
+                      <!-- ===== LOAN DETAILS ===== -->
+                      <div class="row">
+                        <div class="col-lg-3 mb-2">
+                          <label class="form-label">Financial Year</label>
+                          <select class="form-select">
+                            <option value="">Select</option>
+                            <option>2022-2023</option>
+                            <option>2023-2024</option>
+                            <option>2024-2025</option>
+                            <option>2025-2026</option>
+                          </select>
+                        </div>
+
+                        <div class="col-lg-3 mb-2">
+                          <label class="form-label">Accrued Interest</label>
+                          <input type="text" class="form-control">
+                        </div>
+                      </div>
+
+                      <hr>
+
+                      <!-- ================= FUND RELEASED ================= -->
+                      <h6>Fund Released Details</h6>
+                      <div class="fund-container">
+                        <div class="row fund-row">
+                          <div class="col-lg-3 mb-2">
+                            <label>Total Fund Released</label>
+                            <input type="text" class="form-control">
+                          </div>
+                          <div class="col-lg-3 mb-2">
+                            <label>Released Date</label>
+                            <input type="date" class="form-control">
+                          </div>
+                          <!-- <div class="col-lg-3 mb-2">
+                            <label>Credited Account Details</label>
+                            <input type="text" class="form-control">
+                          </div> -->
+                          <div class="col-lg-3 mb-2">
+                            <label>Credited Account Details</label>
+                            <input type="text" class="form-control">
+                          </div>
+                          <div class="col-lg-3 mb-2">
+                            <label>ROI</label>
+                            <input type="text" class="form-control">
+                          </div>
+
+                          <div class="col-lg-12 text-end">
+                            <button type="button" class="btn btn-sm btn-success"
+                              onclick="addInnerRow(this,'fund-container','fund-row')">+</button>
+                            <button type="button" class="btn btn-sm btn-danger"
+                              onclick="removeInnerRow(this,'fund-row')">-</button>
+                          </div>
+                        </div>
+                      </div>
+
+                      <hr>
+
+                      <!-- ================= LOAN AMOUNT ================= -->
+                      <h6>Loan Amount Details</h6>
+                      <div class="loan-container">
+                        <div class="row loan-row">
+                          <div class="col-lg-3 mb-2">
+                            <label>Loan Amount</label>
+                            <input type="text" class="form-control">
+                          </div>
+                          <div class="col-lg-3 mb-2">
+                            <label>Subsidy Amount</label>
+                            <input type="text" class="form-control">
+                          </div>
+                          <div class="col-lg-3 mb-2">
+                            <label>Sanction Date</label>
+                            <input type="date" class="form-control">
+                          </div>
+                          <div class="col-lg-3 mb-2">
+                              <label for="" class="form-lable">Upload Proceeding</label>
+                              <input
+                                type="file"
+                                class="form-control"
+                                placeholder="Enter"
+                              />
+                            </div>
+                            <div class="col-lg-3 mb-2">
+                              <label for="" class="form-lable"
+                                >Date of Disbursement</label
+                              >
+                              <input
+                                type="date"
+                                class="form-control"
+                                placeholder="Enter"
+                              />
+                            </div>
+                          <div class="col-lg-3 mb-2">
+                            <label>ROI</label>
+                            <input type="text" class="form-control">
+                          </div>
+                          <div class="col-lg-3 mb-2">
+                              <label for="" class="form-lable"
+                                >No of Installments</label
+                              >
+                              <input
+                                type="text"
+                                class="form-control"
+                                placeholder="Enter"
+                              />
+                            </div>
+                            <div class="col-lg-3 mb-2">
+                              <label for="" class="form-lable">Loan Installment details</label>
+                              <input
+                                type="file"
+                                class="form-control"
+                                placeholder="Enter"
+                              />
+                            </div>
+
+                          <div class="col-lg-12 text-end">
+                            <button type="button" class="btn btn-sm btn-success"
+                              onclick="addInnerRow(this,'loan-container','loan-row')">+</button>
+                            <button type="button" class="btn btn-sm btn-danger"
+                              onclick="removeInnerRow(this,'loan-row')">-</button>
+                          </div>
+                        </div>
+                      </div>
+
+                      <hr>
+                      <h6>Total-Repayment-Details</h6>
+
+                      <div class="">
+                              <div class="row">
+                          
+                            <div class="col-lg-3 mb-2">
+                              <label for="" class="form-lable"
+                                >Installments Paid</label
+                              >
+                              <input
+                                type="text"
+                                class="form-control"
+                                placeholder="Enter"
+                              />
+                            </div>
+
+                            <div class="col-lg-3 mb-2">
+                              <label for="" class="form-lable"
+                                >Installment Amount</label
+                              >
+                              <input
+                                type="text"
+                                class="form-control"
+                                placeholder="Enter"
+                              />
+                            </div>
+
+                            <div class="col-lg-3 mb-2">
+                              <label for="" class="form-lable"
+                                >Total Installment Amount Paid</label
+                              >
+                              <input
+                                type="text"
+                                class="form-control"
+                                placeholder="Enter"
+                              />
+                            </div>
+
+                            <div class="col-lg-3 mb-2">
+                              <label for="" class="form-lable"
+                                >Outstanding amount</label
+                              >
+                              <input
+                                type="text"
+                                class="form-control"
+                                placeholder="Enter"
+                              />
+                            </div>
+                            </div>
+                          
+                      
+                        
+
+
+                      </div>
+                      <hr>
+
+                      <!-- ================= REPAYMENT ================= -->
+                      <h6>Repayment</h6>
+                      <div class="repayment-container">
+                        <div class="row repayment-row">
+                          <div class="col-lg-3 mb-2">
+                            <label>Installment No</label>
+                            <input type="text" class="form-control">
+                          </div>
+                          <div class="col-lg-3 mb-2">
+                            <label>Amount</label>
+                            <input type="text" class="form-control">
+                          </div>
+                          <div class="col-lg-3 mb-2">
+                            <label>Principal</label>
+                            <input type="text" class="form-control">
+                          </div>
+                          <div class="col-lg-3 mb-2">
+                            <label>Interest</label>
+                            <input type="text" class="form-control">
+                          </div>
+                          <div class="col-lg-3 mb-2">
+                            <label>Due-date</label>
+                            <input type="text" class="form-control">
+                          </div>
+                          <div class="col-lg-3 mb-2">
+                                  <label for="" class="form-label"
+                                    >Payment Date
+                                  </label>
+                                  <input
+                                    type="date"
+                                    class="form-control"
+                                    placeholder="Enter"
+                                  />
+                                </div>
+
+                          <div class="col-lg-12 text-end">
+                            <button type="button" class="btn btn-sm btn-success"
+                              onclick="addInnerRow(this,'repayment-container','repayment-row')">+</button>
+                            <button type="button" class="btn btn-sm btn-danger"
+                              onclick="removeInnerRow(this,'repayment-row')">-</button>
+                          </div>
+                        </div>
+                      </div>
+
+                    </div>
+                  </div>
+
+                </div>
+
+              </div>
+
+
+
+                
+              </div>
+
+              <!-- ========group lending=========== -->
+              <!-- ================= GROUP LENDING ================= -->
+              <div class="container my-4">
+
+                <h4 class="mb-3">Group Lending Details</h4>
+
+                <!-- ===== ALL GROUP LENDING CONTAINER ===== -->
+                <div id="groupLoanMainContainer">
+
+                  <!-- ===== SINGLE GROUP LENDING BLOCK ===== -->
+                  <div class="card mb-4 group-main-loan">
+                    <div class="card-body">
+
+                      <!-- HEADER -->
+                      <div class="d-flex justify-content-between align-items-center mb-2">
+                        <h5 class="text-success">Group Lending</h5>
+                        <div>
+                          <button type="button" class="btn btn-sm btn-success"
+                            onclick="addGroupLoan()">+ Add Group Lending</button>
+                          <button type="button" class="btn btn-sm btn-danger"
+                            onclick="removeGroupLoan(this)">Remove</button>
+                        </div>
+                      </div>
+
+                      <!-- ===== BASIC DETAILS ===== -->
+                      <div class="row">
+                        <div class="col-lg-3 mb-2">
+                          <label class="form-label">Financial Year</label>
+                          <select class="form-select">
+                            <option value="">Select</option>
+                            <option>2022-2023</option>
+                            <option>2023-2024</option>
+                            <option>2024-2025</option>
+                            <option>2025-2026</option>
+                          </select>
+                        </div>
+
+                        <div class="col-lg-3 mb-2">
+                          <label class="form-label">Accrued Interest</label>
+                          <input type="text" class="form-control">
+                        </div>
+                      </div>
+
+                      <hr>
+
+                      <!-- ===== FUND RELEASED ===== -->
+                      <h6>Group Fund Released</h6>
+                      <div class="group-fund-container">
+                        <div class="row group-fund-row">
+
+                          <div class="col-lg-3 mb-2">
+                            <label>Total Fund Released</label>
+                            <input type="text" class="form-control">
+                          </div>
+
+                          <div class="col-lg-3 mb-2">
+                            <label>Released Date</label>
+                            <input type="date" class="form-control">
+                          </div>
+
+                          <div class="col-lg-3 mb-2">
+                            <label>Account Details</label>
+                            <input type="text" class="form-control">
+                          </div>
+
+                          <div class="col-lg-3 mb-2">
+                            <label>ROI</label>
+                            <input type="text" class="form-control">
+                          </div>
+
+                          <div class="col-lg-12 text-end">
+                            <button type="button" class="btn btn-sm btn-success"
+                              onclick="addInnerRow(this,'group-fund-container','group-fund-row')">+</button>
+                            <button type="button" class="btn btn-sm btn-danger"
+                              onclick="removeInnerRow(this,'group-fund-row')">-</button>
+                          </div>
+
+                        </div>
+                      </div>
+
+                      <hr>
+
+                      <!-- ===== LOAN AMOUNT ===== -->
+                      <h6>Group Loan Amount</h6>
+                      <div class="group-loan-container">
+                        <div class="row group-loan-row">
+
+                          <div class="col-lg-3 mb-2">
+                            <label>Loan Amount</label>
+                            <input type="text" class="form-control">
+                          </div>
+
+                          <div class="col-lg-3 mb-2">
+                            <label>Subsidy Amount</label>
+                            <input type="text" class="form-control">
+                          </div>
+
+                          <div class="col-lg-3 mb-2">
+                            <label>Sanction Date</label>
+                            <input type="date" class="form-control">
+                          </div>
+
+                          <div class="col-lg-3 mb-2">
+                            <label>ROI</label>
+                            <input type="text" class="form-control">
+                          </div>
+
+                          <div class="col-lg-12 text-end">
+                            <button type="button" class="btn btn-sm btn-success"
+                              onclick="addInnerRow(this,'group-loan-container','group-loan-row')">+</button>
+                            <button type="button" class="btn btn-sm btn-danger"
+                              onclick="removeInnerRow(this,'group-loan-row')">-</button>
+                          </div>
+
+                        </div>
+                      </div>
+
+                      <hr>
+
+                      <!-- ===== REPAYMENT ===== -->
+                      <h6>Group Repayment</h6>
+                      <div class="group-repayment-container">
+                        <div class="row group-repayment-row">
+
+                          <div class="col-lg-3 mb-2">
+                            <label>Installment No</label>
+                            <input type="text" class="form-control">
+                          </div>
+
+                          <div class="col-lg-3 mb-2">
+                            <label>Installment Amount</label>
+                            <input type="text" class="form-control">
+                          </div>
+
+                          <div class="col-lg-3 mb-2">
+                            <label>Principal</label>
+                            <input type="text" class="form-control">
+                          </div>
+
+                          <div class="col-lg-3 mb-2">
+                            <label>Interest</label>
+                            <input type="text" class="form-control">
+                          </div>
+
+                          <div class="col-lg-12 text-end">
+                            <button type="button" class="btn btn-sm btn-success"
+                              onclick="addInnerRow(this,'group-repayment-container','group-repayment-row')">+</button>
+                            <button type="button" class="btn btn-sm btn-danger"
+                              onclick="removeInnerRow(this,'group-repayment-row')">-</button>
+                          </div>
+
+                        </div>
+                      </div>
+
+                    </div>
+                  </div>
+
+                </div>
+
+              </div>
+
+              <!-- =================================== -->
+
+
+
+
+              
+              
+              
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+            </div>
+
+              
+            </fieldset>
+            </section>
+
+
+
+            
+
+        </main>
+        <!-- ==================================================== -->
+        
+      </div>
+    </div>
+
+    <script src="./assets/Jquery/jquery.min.js"></script>
+    <!-- Bootstrap JS (no jQuery required) -->
+    <script src="./assets/bootstrap/Js/bootstrap.bundle.min.js"></script>
+    <!-- <script src="./assets/bootstrap/Js/bootstrap.min.js"></script> -->
+    <!-- <script src="./assets/bootstrap/Js/popper.min.js"></script> -->
+
+    <!-- new_carousel  -->
+    <script src="./assets/owlcarousel/owl.carousel.min.js"></script>
+
+    <script>
+      document.addEventListener("DOMContentLoaded", function () {
+        const body = document.body;
+        const sidebarToggle = document.getElementById("sidebarToggle");
+        const sidebarBackdrop = document.querySelector(".sidebar-backdrop");
+        const navLinks = document.querySelectorAll(".sidebar .nav-link");
+        const collapses = document.querySelectorAll(".sidebar .collapse");
+
+        function isMobile() {
+          return window.innerWidth < 992;
+        }
+
+        function closeAllAccordions() {
+          collapses.forEach((collapse) => {
+            if (collapse.classList.contains("show")) {
+              collapse.classList.remove("show");
+            }
+          });
+
+          document
+            .querySelectorAll('.sidebar [data-bs-toggle="collapse"]')
+            .forEach((trigger) => {
+              trigger.setAttribute("aria-expanded", "false");
+            });
+        }
+
+        function closeMobileSidebar() {
+          body.classList.remove("sidebar-open");
+          closeAllAccordions();
+        }
+
+        sidebarToggle.addEventListener("click", function () {
+          if (isMobile()) {
+            body.classList.toggle("sidebar-open");
+
+            // If closing sidebar → close accordions
+            if (!body.classList.contains("sidebar-open")) {
+              closeAllAccordions();
+            }
+          } else {
+            body.classList.toggle("sidebar-collapsed");
+
+            // Always close accordions on desktop collapse
+            if (body.classList.contains("sidebar-collapsed")) {
+              closeAllAccordions();
+            }
+          }
+        });
+
+        // Close when clicking backdrop
+        sidebarBackdrop.addEventListener("click", closeMobileSidebar);
+
+        // Close sidebar when link clicked (mobile)
+        navLinks.forEach((link) => {
+          link.addEventListener("click", function () {
+            if (isMobile()) {
+              closeMobileSidebar();
+            }
+          });
+        });
+
+        // Cleanup on resize
+        window.addEventListener("resize", function () {
+          if (!isMobile()) {
+            body.classList.remove("sidebar-open");
+            closeAllAccordions();
+          }
+        });
+      });
+    </script>
+    <script>
+      document.getElementById('itrYes').onclick = function () {
+        document.getElementById('reasonDiv').classList.add('d-none');
+      };
+
+      document.getElementById('itrNo').onclick = function () {
+        document.getElementById('reasonDiv').classList.remove('d-none');
+      };
+    </script>
+    <script>
+    document.addEventListener("click", function (e) {
+
+      // ADD ROW
+      if (e.target.classList.contains("addRow")) {
+
+        let container = document.getElementById("otherStaffContainer");
+        let currentRow = e.target.closest(".staff-row");
+
+        let newRow = currentRow.cloneNode(true);
+
+        // clear values in cloned row
+        newRow.querySelectorAll("input").forEach(i => i.value = "");
+        newRow.querySelectorAll("select").forEach(s => s.selectedIndex = 0);
+
+        container.appendChild(newRow);
+      }
+
+      // REMOVE ROW
+      if (e.target.classList.contains("removeRow")) {
+
+        let rows = document.querySelectorAll(".staff-row");
+
+        if (rows.length > 1) {
+          e.target.closest(".staff-row").remove();
+        }
+      }
+
+    });
+    </script>
+    <script src="./assets/js/dsbcu_elections.js"></script>
+    <script src="./assets/js/inspection_register.js"></script>
+    <script src="./assets/js/bank_details.js"></script>
+    <script src="./assets/js/financial_module.js"></script>
+    <script src="./assets/js/financial-stages.js"></script>
+    <script src="./assets/js/ncdc-add-row.js"></script>
+    <script src="./assets/js/dsbcu_audit.js"></script>
+    
+
+    
+
+  </body>
+</html>

@@ -1,0 +1,864 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+  <!-- Basic Page Needs
+================================================== -->
+  <meta charset="utf-8">
+  <title>AP - Sheep Feed</title>
+
+  <!-- Mobile Specific Metas
+================================================== -->
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="description" content="Html5">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
+
+  <!-- Favicon
+================================================== -->
+  <link rel="icon" type="image/png" href="./assets/images/icons/AP Logo.png">
+
+  <!-- <span> ui Developer : Shaik Wazid (Entrolabs IT Soluetions)</span> -->
+  <!-- <span> ux Developer : Bindu Mendi (Entrolabs IT Soluetions)</span> -->
+
+  <!-- CSS
+================================================== -->
+  <!-- Bootstrap -->
+  <!-- <link rel="stylesheet" href="./assets/bootstrap/bootstrap.min.css"> -->
+  <link rel="stylesheet" href="./assets/bootstrap_new/css/bootstrap.min.css">
+  <!-- FontAwesome -->
+  <!-- <link rel="stylesheet" href="./assets/fontawesome/css/all.min.css"> -->
+  <link rel="stylesheet" href="./assets/fontawesome/fontawesome-free-6.5.1-web/css/all.min.css">
+  <!-- Animation -->
+  <link rel="stylesheet" href="./assets/animate-css/animate.css">
+  <!-- slick Carousel -->
+  <link rel="stylesheet" href="./assets/slick/slick.css">
+  <link rel="stylesheet" href="./assets/slick/slick-theme.css">
+
+  <link rel="stylesheet" href="./assets/colorbox/colorbox.css">
+  <!-- Template styles-->
+  <link rel="stylesheet" href="./assets/css/style.css">
+  <link rel="stylesheet" href="./assets/Fonts/poppins/stylesheet.css">
+  <link rel="stylesheet" href="./assets/Fonts/Merienda/stylesheet.css">
+  <!-- owl_carosel -->
+  <link rel="stylesheet" href="./assets/owlcarousel/owl.carousel.min.css">
+  <!-- fancy_box_Css -->
+  <link rel="stylesheet" href="./assets/fancybox/jquery.fancybox.min.css">
+
+</head>
+
+<body>
+  <div class="body-inner">
+    <div class="color-switcher">
+      <div class="switcher-btn">
+        <span><img src="./assets/images/icons/palette.png" class="shadow-lg" width="20px" alt=""></span>
+      </div>
+      <h3>select color</h3>
+      <div class="theme-buttons-container">
+        <!-- <span class="theme-buttons" id="light" onclick="switchTheme('light')" data-color="#8e44ad"></span> -->
+        <span class="theme-buttons" id="brown" onclick="switchTheme('brown')" data-color="rgb(84 43 0)"></span>
+        <span class="theme-buttons" id="dark" onclick="switchTheme('dark')" data-color="#ad8c44"></span>
+        <span class="theme-buttons" id="modern" onclick="switchTheme('modern')" data-color="#6c44ad"></span>
+        <span class="theme-buttons" id="retro" onclick="switchTheme('retro')" data-color="#446ead"></span>
+        <span class="theme-buttons" id="high-contrast" onclick="switchTheme('high-contrast')"
+          data-color="#212120"></span>
+        <span class="theme-buttons" id="green" onclick="switchTheme('green')" data-color="rgb(0 96 66)"></span>
+        <span class="theme-buttons" id="blue" onclick="switchTheme('blue')" data-color="#00308F"></span>
+
+      </div>
+    </div>
+
+
+    <!-- Header start -->
+    <header id="header" class="header-one ">
+      <div class="first_bg d-none">
+        <div class="container-fluid">
+          <div class="logo-area">
+            <div class="row align-items-center">
+              <div class="logo col-lg-3 text-center text-lg-left ">
+                <div class="">
+                  <div class="logo_one d-lg-block d-md-block d-none d-xl-block">
+                    <img src="./assets/images/persons/cm_nobg.png" class="img-fluid" alt="logo">
+                  </div>
+                  <div class="titles d-lg-block d-md-block d-none d-xl-block">
+                    <h6>Sri Nara Chandrababu Naidu Garu</h6>
+                    <p>Hon'ble Chief Minister Govt. of Andhra Pradesh</p>
+                  </div>
+                </div>
+              </div>
+              <div class=" col-lg-6 text-center 0">
+                <div class="">
+
+
+                  <div class="logo2">
+                    <div class="logo_one d-lg-block d-md-block d-none d-xl-block">
+                      <img src="./assets/images/icons/andhra-pradesh-state-new-emblem-logo-ECDF9406BD-seeklogo.com_.png"
+                        class="img-fluid" alt="logo">
+                    </div>
+                    <h3 class="mb-0 main_title"><span class="one">ANDHRA PRADESH</span> </h3>
+                    <h6 class="mb-0 last "> <span class="">SHEEP & GOAT DEVELOPMENT CO-OPERATIVE FEDERATION LIMITED
+                      </span></h6>
+                  </div>
+
+                </div>
+              </div>
+
+
+              <div class="logo col-lg-3 text-center">
+                <div class="">
+
+                  <div class="logo_one d-lg-block d-md-block d-none tex-center d-xl-block">
+                    <img src="./assets/images/persons/mcms_nobg.png" class="img-fluid" alt="logo">
+                  </div>
+                  <div class="titles d-lg-block d-md-block d-none d-xl-block">
+                    <h6>Sri Nara Chandrababu Naidu Garu</h6>
+                    <p>Hon'ble Chief Minister Govt. of Andhra Pradesh</p>
+                  </div>
+                </div>
+
+              </div>
+
+
+
+              <div class="col-lg-3 header-right d-none">
+                <ul class="top-info-box">
+                  <li class="header-get-a-quote">
+                    <a class="btn btn-primary" href="#" target="_blank">Login</a>
+                  </li>
+                  <li>
+                    <div class="">
+                      <div class="dropdown " style="margin-top: 10px;">
+                        <span class=" dropdown-toggle " data-bs-toggle="dropdown" aria-expanded="false">
+                          <i class="fa fa-wheelchair fs-6 " aria-hidden="true"></i>
+                        </span>
+
+
+                        <ul class="dropdown-menu font_sizes text-center" style="min-width: 40px;">
+                          <li class="nav-item "
+                            style="list-style: none;border-right: 0px;  padding-right:0px;  margin-right:0px;"">
+                                    <span id=" btn-increase" class="btn1  fw-medium ">A+</span>
+
+                          </li>
+                          <li class="nav-item "
+                            style="list-style: none;border-right: 0px;  padding-right:0px;  margin-right:0px;">
+                            <span id="btn-orig" class="btn1  fw-medium">A</span>
+
+                          </li>
+                          <li class="nav-item "
+                            style="list-style: none;border-right: 0px;  padding-right:0px;  margin-right:0px;"">
+                                    <span id=" btn-decrease" class="btn1 active  fw-medium">A-</span>
+
+                          </li>
+
+
+                          <style>
+                            #btn-decrease {
+                              font-size: 12px;
+                            }
+
+                            #btn-orig {
+                              font-size: 14px;
+                            }
+
+                            #btn-increase {
+                              font-size: 12px;
+                            }
+                          </style>
+                        </ul>
+                      </div>
+                    </div>
+                  </li>
+
+
+                </ul><!-- Ul end -->
+              </div><!-- header right end -->
+            </div><!-- logo area end -->
+
+          </div><!-- Row end -->
+        </div><!-- Container end -->
+      </div>
+
+
+      <div class="header_bg card border-0 ">
+        <div class="container-fluid px-0 container--1 ">
+
+          <div class="">
+            <div>
+              <img src="./assets/images/AP sheep fed header1.png" class="img-fluid" style="width: 100%;"
+                alt="header_img">
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+      <div class="site-navigation">
+        <div class="container-fluid">
+          <div class="row">
+            <div class="col-lg-12">
+              <nav
+                class="navbar navbar-expand-lg navbar-dark p-0 d-flex w-auto align-items-center justify-content-between">
+
+
+                <div class="d-xl-none d-lg-none d-md-none d-sm-block d-block">
+                  <h5 class="text-white mb-0">APSheepFeed</h5>
+                </div>
+
+                <div class="">
+                  <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                    data-bs-target=".navbar-collapse" aria-controls="navbar-collapse" aria-expanded="false"
+                    aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                  </button>
+                </div>
+
+
+                <div id="navbar-collapse" class="collapse navbar-collapse">
+                  <ul class="nav navbar-nav mx-auto">
+                    <li class="nav-item "><a class="nav-link" href="./index.html">Home</a></li>
+
+                    <li class="nav-item dropdown ">
+                      <a href="#" class="nav-link dropdown-toggle" data-toggle="dropdown">About us<i
+                          class="fa fa-angle-down"></i></a>
+                      <ul class="dropdown-menu" role="menu">
+                        <li class=""><a href="./history.html">History</a></li>
+                        <li><a href="./aims_objectives.html">Aims & objectives</a></li>
+                        <li><a href="./bye_laws.html">Bye laws</a></li>
+                        <li><a href="./organogram.html">Organogram</a></li>
+                        <li><a href="./board_directors.html">Board of Directors</a></li>
+                      </ul>
+                    </li>
+
+                    <li class="nav-item active dropdown ">
+                      <a href="#" class="nav-link dropdown-toggle" data-toggle="dropdown">Schemes<i
+                          class="fa fa-angle-down"></i></a>
+                      <ul class="dropdown-menu" role="menu">
+                        <li><a href="./ncdc_schemes.html">NCDC</a></li>
+                        <li><a href="./group_lending_schemes.html">Group Lending</a></li>
+                        <li><a href="./nlm_schemes.html">NLM (CSS)</a></li>
+                      </ul>
+                    </li>
+
+
+
+                    <li class="nav-item "><a class="nav-link" href="./documents.html">Documents</a></li>
+                    <li class="nav-item "><a class="nav-link" href="./gallery.html">Gallery</a></li>
+                    <li class="nav-item "><a class="nav-link" href="./rti.html">RTI</a></li>
+
+
+                    <li class="nav-item dropdown ">
+                      <a href="#" class="nav-link dropdown-toggle" data-toggle="dropdown">Support<i
+                          class="fa fa-angle-down"></i></a>
+                      <ul class="dropdown-menu" role="menu">
+                        <li><a href="./key_contacts.html">Key Contacts</a></li>
+                        <li><a href="./ed_vas.html">ED & VAS (DSBCU’s)</a></li>
+                        <li><a href="./contact_us.html">Contact Us</a></li>
+                      </ul>
+                    </li>
+
+                    <!-- <li class="nav-item dropdown ">
+                          <a href="#" class="nav-link dropdown-toggle" data-toggle="dropdown">Recruitment<i class="fa fa-angle-down"></i></a>
+                          <ul class="dropdown-menu" role="menu">
+                            <li><a href="./notification.html">Notification</a></li>
+                            <li><a href="#">Application Form</a></li>
+                          </ul>
+                      </li> -->
+                    <li class="nav-item "><a class="nav-link " href="./downloads.html">Downloads</a></li>
+
+                    <li class="nav-item "><a class="nav-link" href="./Admin/login.html">Login</a></li>
+
+
+
+
+                  </ul>
+                </div>
+              </nav>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!--/ Navigation end -->
+    </header>
+
+    <!--/ Header end -->
+
+
+
+    <!-- bread_crub_start -->
+
+    <section class="">
+      <div class="container  page-title breadcrumbs-section c_shadow  ">
+        <div class="">
+          <div class="py-2">
+            <div class=" text-center">
+              <div class="title_heading">
+                <h1>SCHEMES</h1>
+              </div>
+              <ol class="breadcrumb d-flex justify-content-center">
+                <li class="breadcrumb-item"><a href="./index.html">Home</a></li>
+                <li class="breadcrumb-item " aria-current="page"><a href="#" class="active">NCDC </a></li>
+              </ol>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- bread_crub_end -->
+
+
+
+
+
+    <!-- Content start-->
+
+
+    <section>
+      <div class="container">
+        <div class="card cc_card">
+          <div class="card-header cc_header">
+            <h6>NATIONAL COOPERATIVE DEVELOPMENT CORPORATION (NCDC)</h6>
+          </div>
+          <div class="card-body">
+
+            <div class="text-end">
+              <button type="button" class="btn down_btn"><span class=""><i
+                    class="fa-solid fa-arrow-down-wide-short"></i></span> Download</button>
+            </div>
+
+            <div>
+
+
+              <iframe
+                src="https://view.officeapps.live.com/op/embed.aspx?src=https://apsheepfed.com/wp-content/uploads/2024/07/NCDC-1.pptx"
+                width="1060" height="620" frameborder="0" allowfullscreen
+                style="max-width:100%; height:620px; margin-top: 20px;">
+              </iframe>
+
+
+            </div>
+
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+
+
+
+    <!-- Content end -->
+
+
+
+
+
+
+    <footer id="footer" class="footer shadow bg-overlay ">
+      <div class="footer-main">
+        <div class="container">
+          <div class="row justify-content-between">
+            <div class="col-lg-3 col-md-6 mb-2">
+              <div class=" footer-widget footer-about">
+                <img loading="lazy" class="footer-logo"
+                  src="./assets/images/icons/andhra-pradesh-state-new-emblem-logo-ECDF9406BD-seeklogo.com_.png"
+                  width="80" alt="Constra">
+
+                <p>Andhra Pradesh Sheep & Goat Development Co-Operative Federation Limited.</p>
+
+                <div class=" mt-3">
+                  <div class="footer-social ms-2 mt-4">
+                    <ul>
+                      <li><a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a></li>
+                      <li><a href="#" aria-label="youtube"><i class="fa-brands fa-youtube"></i></a>
+                      </li>
+                      <li><a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a></li>
+                    </ul>
+                  </div>
+                </div>
+
+              </div><!-- Col end -->
+            </div><!-- Col end -->
+
+            <div class="col-lg-3 col-md-6 mb-2">
+              <div class=" footer-widget ">
+                <h3 class="widget-title">Quick Links</h3>
+                <ul class="list-arrow">
+                  <li><a href="#">About</a></li>
+                  <li><a href="#">Gallery</a></li>
+                  <li><a href="#">RTI</a></li>
+                  <li><a href="#">Support </a></li>
+                  <li><a href="#">Contact</a></li>
+                </ul>
+              </div><!-- Col end -->
+            </div><!-- Col end -->
+            <div class="col-lg-3 col-md-6 mb-2">
+              <div class=" footer-widget ">
+                <h3 class="widget-title">External Links</h3>
+                <ul class="list-arrow">
+                  <li><a href="#">NIDHI</a></li>
+                  <li><a href="#">CFMS</a></li>
+                  <li><a href="#">AHD</a></li>
+                  <li><a href="#" target="_blank">NLM</a></li>
+                  <li><a href="#" target="_blank">DAH & DAIYING</a></li>
+
+                </ul>
+              </div><!-- Col end -->
+            </div>
+            <div class="col-lg-3 col-md-6 mb-2">
+              <div class="  footer-widget">
+
+                <h3 class="widget-title">Visitor Count</h3>
+
+                <div class="">
+                  <span class="website-counter"></span>
+                </div>
+
+
+
+
+              </div>
+            </div><!-- Col end -->
+          </div><!-- Row end -->
+        </div><!-- Container end -->
+      </div><!-- Footer main end -->
+
+      <div class="copyright">
+        <div class="container">
+          <div class="row align-items-center">
+            <div class="col-md-9">
+              <div class="copyright-info text-center">
+                <p class="mb-0">© 2026<span> Copyright</span> <span class="px-1 sitename">Andhra Pradesh Sheep & Goat
+                    Development Co-Operative Federation Limited.</span> <span>All Rights Reserved</span></p>
+              </div>
+            </div>
+
+            <div class="col-lg-3" style="border-left: 1px solid #fff;">
+              <div class="designed   tex-center">
+                <small class="mb-0 text-white"> Designed and Developed by </small>
+                <a href="#/" class="ps-3" target="_blank">
+                  <img src="./assets/images/icons/logo-white.png" alt="image" class="img-fluid" />
+                </a>
+
+              </div>
+            </div>
+
+
+
+
+          </div><!-- Row end -->
+
+          <!-- <div id="back-to-top" data-spy="affix" data-offset-top="10" class="back-to-top position-fixed">
+          <button class="btn btn-primary" title="Back to Top">
+            <i class="fa fa-angle-double-up"></i>
+          </button>
+        </div> -->
+
+          <!-- BACK TO TOP BUTTON -->
+          <div id="back-to-top">
+            <button aria-label="Back to Top">
+              <i class="fa fa-arrow-up"></i>
+              <svg class="progress-ring" width="48" height="48">
+                <circle class="progress-ring__circle" cx="24" cy="24" r="22"></circle>
+              </svg>
+            </button>
+          </div>
+
+
+
+
+        </div><!-- Container end -->
+      </div><!-- Copyright end -->
+    </footer>
+
+    <!-- Footer end -->
+  </div>
+
+  <!-- Javascript Files
+  ================================================== -->
+
+  <!-- initialize jQuery Library -->
+  <script src="./assets/jQuery/jquery.min.js"></script>
+  <!-- Bootstrap jQuery -->
+  <!-- <script src="./assets/bootstrap_new/Js/bootstrap.min.js" defer></script> -->
+  <script src="./assets/bootstrap_new/Js/popper.min.js" defer></script>
+  <script src="./assets/bootstrap_new/Js/bootstrap.bundle.min.js" defer></script>
+  <!-- Slick Carousel -->
+  <script src="./assets/slick/slick.min.js"></script>
+  <script src="./assets/slick/slick-animation.min.js"></script>
+  <!-- Color box -->
+  <script src="./assets/colorbox/jquery.colorbox.js"></script>
+  <!-- shuffle -->
+  <script src="./assets/shuffle/shuffle.min.js" defer></script>
+  <script src="./assets/js/script.js"></script>
+  <!-- owl_carousel_js   -->
+  <script src="./assets/owlcarousel/owl.carousel.min.js"></script>
+  <!-- Easy_ticker_Js -->
+  <script src="./assets/easyticker/jquery.easy-ticker.js"></script>
+  <script src="./assets/fancybox/jquery.fancybox.min.js"></script>
+
+  <!-- Body inner end -->
+
+
+
+
+  <!-- font-sizes_script_Start  -->
+  <script>
+    var $affectedElements = $("p, h1, h2, h3, h4, h5, h6, a"); // Can be extended, ex. $("div, p, span.someClass")
+
+    // Storing the original size in a data attribute so size can be reset
+    $affectedElements.each(function () {
+      var $this = $(this);
+      $this.data("orig-size", $this.css("font-size"));
+    });
+
+    $("#btn-increase").click(function () {
+      changeFontSize(1);
+    })
+
+    $("#btn-decrease").click(function () {
+      changeFontSize(-1);
+    })
+
+    $("#btn-orig").click(function () {
+      $affectedElements.each(function () {
+        var $this = $(this);
+        $this.css("font-size", $this.data("orig-size"));
+      });
+    })
+
+    function changeFontSize(direction) {
+      $affectedElements.each(function () {
+        var $this = $(this);
+        $this.css("font-size", parseInt($this.css("font-size")) + direction);
+      });
+    }
+
+  </script>
+  <!-- font-sizes_script_Start  -->
+
+  <!-- color_switcher_script_start -->
+
+  <script>
+    document.querySelector(".switcher-btn").onclick = () => {
+      document.querySelector(".color-switcher").classList.toggle("active");
+    };
+    function switchTheme(theme) {
+      if (theme === 'light') {
+        // cus styles start
+        document.documentElement.style.setProperty('--textwhite', '#000000');
+        document.documentElement.style.setProperty('--textblack', '#000');
+        document.documentElement.style.setProperty('--themecolor', '#000000');
+        document.documentElement.style.setProperty('--themebgcolor', '#ffffff');
+        document.documentElement.style.setProperty('--linkcolor', '#000000');
+        document.documentElement.style.setProperty('--dropbg', '#f2f2f2');
+        document.documentElement.style.setProperty('--dropcolor', '#000000');
+        document.documentElement.style.setProperty('--linkhover', '#f2f2f2');
+        document.documentElement.style.setProperty('--backgroundlg', 'linear-gradient(90deg, rgb(255 255 255) 0%, rgb(255 255 255 / 89%) 43%)');
+        document.documentElement.style.setProperty('--beforebgcolor', '#e7e2e2');
+        document.documentElement.style.setProperty('--secbgcolor', 'rgb(231 226 226)');
+        document.documentElement.style.setProperty('--sectitleborder', '#f2f2f2');
+        document.documentElement.style.setProperty('--text_active', '#f2f2f2');
+
+      } else if (theme === 'dark') {
+        // cus styles start
+        document.documentElement.style.setProperty('--textwhite', '#ffffff');
+        document.documentElement.style.setProperty('--textblack', '#000');
+        document.documentElement.style.setProperty('--themecolor', '#000000');
+        document.documentElement.style.setProperty('--themebgcolor', '#000000');
+        document.documentElement.style.setProperty('--linkcolor', '#ffffff');
+        document.documentElement.style.setProperty('--dropbg', '#000000');
+        document.documentElement.style.setProperty('--dropcolor', '#ffffff');
+        document.documentElement.style.setProperty('--linkhover', '#565150ab');
+        document.documentElement.style.setProperty('--backgroundlg', 'linear-gradient(90deg, rgb(0 0 0) 0%, rgb(147 145 145) 121%)');
+        document.documentElement.style.setProperty('--beforebgcolor', '#000000');
+        document.documentElement.style.setProperty('--secbgcolor', 'rgb(0 0 0 / 12%)');
+        document.documentElement.style.setProperty('--sectitleborder', '#000000');
+        document.documentElement.style.setProperty('--text_active', '#565150ab');
+
+      } else if (theme === 'modern') {
+        // cus styles start
+        document.documentElement.style.setProperty('--textwhite', '#ffffff');
+        document.documentElement.style.setProperty('--textblack', '#000');
+        document.documentElement.style.setProperty('--themecolor', '#b41515');
+        document.documentElement.style.setProperty('--themebgcolor', '#b41515');
+        document.documentElement.style.setProperty('--linkcolor', '#ffffff');
+        document.documentElement.style.setProperty('--dropbg', '#b41515');
+        document.documentElement.style.setProperty('--dropcolor', '#ffffff');
+        document.documentElement.style.setProperty('--linkhover', '#450a04ab');
+        document.documentElement.style.setProperty('--backgroundlg', 'linear-gradient(90deg, rgba(180, 21, 21, 1) 31%, rgba(237, 172, 172, 1) 134%)');
+        document.documentElement.style.setProperty('--beforebgcolor', '#b41515');
+        document.documentElement.style.setProperty('--secbgcolor', 'rgb(255 233 233)');
+        document.documentElement.style.setProperty('--sectitleborder', '#b41515');
+        document.documentElement.style.setProperty('--text_active', '#450a04ab');
+
+      } else if (theme === 'retro') {
+        // cus styles start
+        document.documentElement.style.setProperty('--textwhite', '#ffffff');
+        document.documentElement.style.setProperty('--textblack', '#000');
+        document.documentElement.style.setProperty('--themecolor', 'rgb(255 177 0)');
+        document.documentElement.style.setProperty('--themebgcolor', 'rgb(255 177 0)');
+        document.documentElement.style.setProperty('--linkcolor', '#ffffff');
+        document.documentElement.style.setProperty('--dropbg', 'rgba(255, 204, 0, 1)');
+        document.documentElement.style.setProperty('--dropcolor', '#ffffff');
+        document.documentElement.style.setProperty('--linkhover', '#967a09');
+        document.documentElement.style.setProperty('--backgroundlg', 'linear-gradient(90deg, rgba(255, 204, 0, 1) 0%, rgb(255 147 54) 43%)');
+        document.documentElement.style.setProperty('--beforebgcolor', 'rgba(255, 204, 0, 1)');
+        document.documentElement.style.setProperty('--secbgcolor', 'rgb(255 246 230)');
+        document.documentElement.style.setProperty('--sectitleborder', 'rgba(255, 204, 0, 1)');
+        document.documentElement.style.setProperty('--text_active', '#967a09');
+        ;
+      } else if (theme === 'high-contrast') {
+
+        // cus styles start
+        document.documentElement.style.setProperty('--textwhite', '#ffffff');
+        document.documentElement.style.setProperty('--textblack', '#000');
+        document.documentElement.style.setProperty('--themecolor', '#ffa501');
+        document.documentElement.style.setProperty('--themebgcolor', '#FF350C');
+        document.documentElement.style.setProperty('--linkcolor', '#ffffff');
+        document.documentElement.style.setProperty('--dropbg', '#ffa501');
+        document.documentElement.style.setProperty('--dropcolor', '#ffffff');
+        document.documentElement.style.setProperty('--linkhover', '#ffd400');
+        document.documentElement.style.setProperty('--backgroundlg', 'linear-gradient(90deg, #ffa501  0%, #FF350C 50%)');
+        document.documentElement.style.setProperty('--beforebgcolor', '##ffa501 ');
+        document.documentElement.style.setProperty('--secbgcolor', '#fff7dc');
+        document.documentElement.style.setProperty('--sectitleborder', 'ffa501');
+        document.documentElement.style.setProperty('--text_active', '#ffd400');
+
+      } else if (theme === 'green') {
+
+        // cus styles start
+        document.documentElement.style.setProperty('--textwhite', '#ffffff');
+        document.documentElement.style.setProperty('--textblack', '#000');
+        document.documentElement.style.setProperty('--themecolor', 'rgb(0 96 66)');
+        document.documentElement.style.setProperty('--themebgcolor', 'rgb(0 96 66)');
+        document.documentElement.style.setProperty('--linkcolor', '#ffffff');
+        document.documentElement.style.setProperty('--dropbg', 'rgb(0 96 66)');
+        document.documentElement.style.setProperty('--dropcolor', '#ffffff');
+        document.documentElement.style.setProperty('--linkhover', '#07091470');
+        document.documentElement.style.setProperty('--backgroundlg', 'linear-gradient(90deg, rgb(0 96 66) 35%, rgb(68 133 112))');
+        document.documentElement.style.setProperty('--beforebgcolor', 'rgb(0 96 66)');
+        document.documentElement.style.setProperty('--secbgcolor', '#e7ffe1');
+        document.documentElement.style.setProperty('--sectitleborder', 'rgb(0 96 66)');
+        document.documentElement.style.setProperty('--text_active', '#07091470');
+      } else if (theme === 'brown') {
+
+        // cus styles start
+        document.documentElement.style.setProperty('--textwhite', '#ffffff');
+        document.documentElement.style.setProperty('--textblack', '#000');
+        document.documentElement.style.setProperty('--themecolor', 'rgb(84 43 0)');
+        document.documentElement.style.setProperty('--themebgcolor', 'rgb(84 43 0)');
+        document.documentElement.style.setProperty('--linkcolor', '#ffffff');
+        document.documentElement.style.setProperty('--dropbg', 'rgb(84 43 0)');
+        document.documentElement.style.setProperty('--dropcolor', '#ffffff');
+        document.documentElement.style.setProperty('--linkhover', 'rgb(14 10 7 / 94%)');
+        document.documentElement.style.setProperty('--backgroundlg', 'linear-gradient(90deg, rgb(84 43 0) 31%, rgb(153 111 66))');
+        document.documentElement.style.setProperty('--beforebgcolor', 'rgb(84 43 0)');
+        document.documentElement.style.setProperty('--secbgcolor', '#f5e9dc');
+        document.documentElement.style.setProperty('--sectitleborder', 'rgb(84 43 0)');
+        document.documentElement.style.setProperty('--text_active', 'rgb(14 10 7 / 94%)');
+
+      } else if (theme === 'blue') {
+
+        // cus styles start
+        document.documentElement.style.setProperty('--textwhite', '#ffffff');
+        document.documentElement.style.setProperty('--textblack', '#000');
+        document.documentElement.style.setProperty('--themecolor', '#00308F');
+        document.documentElement.style.setProperty('--themebgcolor', '#00308F');
+        document.documentElement.style.setProperty('--linkcolor', '#ffffff');
+        document.documentElement.style.setProperty('--dropbg', '#00308F');
+        document.documentElement.style.setProperty('--dropcolor', '#ffffff');
+        document.documentElement.style.setProperty('--linkhover', '#07091470');
+        document.documentElement.style.setProperty('--backgroundlg', 'linear-gradient(90deg, #052666 0%, #605c97)');
+        document.documentElement.style.setProperty('--beforebgcolor', '#00308F');
+        document.documentElement.style.setProperty('--secbgcolor', '#ebeaff');
+        document.documentElement.style.setProperty('--sectitleborder', '#00308F');
+        document.documentElement.style.setProperty('--text_active', '#07091470');
+
+      }
+    }
+  </script>
+  <!-- color_switcher_script_end -->
+
+
+
+  <!-- animation_scrooling_script -->
+  <script>
+    function reveal() {
+      var reveals = document.querySelectorAll(".reveal");
+
+      for (var i = 0; i < reveals.length; i++) {
+        var windowHeight = window.innerHeight;
+        var
+          elementTop = reveals[i].getBoundingClientRect().top;
+        var elementVisible = 150;
+        if (elementTop < windowHeight -
+          elementVisible) {
+          reveals[i].classList.add("active");
+        }
+        // else {
+        //  reveals[i].classList.remove("active");
+        // }
+
+
+      }
+    }
+    window.addEventListener("scroll", reveal);
+  </script>
+
+
+
+  <script>
+    var counterContainer = document.querySelector(".website-counter");
+    var resetButton = document.querySelector("#reset");
+    var visitCount = localStorage.getItem("page_view");
+
+    if (visitCount) {
+      visitCount = Number(visitCount) + 1;
+      localStorage.setItem("page_view", visitCount);
+    } else {
+      visitCount = 1000;
+      localStorage.setItem("page_view", 1000);
+    }
+
+    function displayCounter(count) {
+      counterContainer.innerHTML = '';
+      var countStr = count.toString();
+
+      for (var i = 0; i < countStr.length; i++) {
+        var digit = document.createElement("div");
+        digit.classList.add("digit");
+        digit.innerText = countStr[i];
+        counterContainer.appendChild(digit);
+      }
+    }
+
+    displayCounter(visitCount);
+
+    // ✅ SAFE EVENT LISTENER
+    if (resetButton) {
+      resetButton.addEventListener("click", () => {
+        visitCount = 1000;
+        localStorage.setItem("page_view", 1000);
+        displayCounter(visitCount);
+      });
+    }
+  </script>
+
+
+  <script>
+    function togglePassword() {
+      var passField = document.getElementById("pass");
+      var eyeIcon = document.getElementById("eyeIcon");
+
+      if (passField.type === "password") {
+        passField.type = "text";
+        eyeIcon.classList.remove("fa-eye-slash");
+        eyeIcon.classList.add("fa-eye");
+      } else {
+        passField.type = "password";
+        eyeIcon.classList.remove("fa-eye");
+        eyeIcon.classList.add("fa-eye-slash");
+      }
+
+    }
+  </script>
+
+
+
+  <script>
+    $('.owl-carousel').owlCarousel({
+      loop: true,
+      margin: 0,
+      responsiveClass: true,
+      navigation: true,
+      navText: ["<i class='fa fa-angle-left'></i>", "<i class='fa fa-angle-right'></i>"],
+      nav: false,
+      items: 1,
+      smartSpeed: 1000,
+      dots: false,
+      autoplay: true,
+      autoplayTimeout: 4000,
+      center: true,
+      responsive: {
+        0: {
+          items: 2
+        },
+        600: {
+          items: 5
+        },
+        1000: {
+          items: 5
+        },
+
+      }
+    })
+  </script>
+
+
+  <!-- easy_ticker_down -->
+  <script>
+    $(document).ready(function () {
+
+      $('.downWrapper').easyTicker({
+        direction: 'down',
+        easing: 'swing',
+        speed: 'slow',
+        interval: 2000,
+        height: 'auto',
+        visible: 0,
+        mousePause: true,
+        controls: {
+          up: '',
+          down: '',
+          toggle: '',
+          playText: 'Play',
+          stopText: 'Stop'
+        },
+        callbacks: {
+          before: false,
+          after: false
+        }
+      });
+
+    });
+  </script>
+
+
+  <!-- scroll_icon_progress_Script -->
+  <script>
+    const backToTop = document.getElementById("back-to-top");
+    const progressCircle = document.querySelector(".progress-ring__circle");
+    const radius = 22;
+    const circumference = 2 * Math.PI * radius;
+
+    progressCircle.style.strokeDasharray = circumference;
+    progressCircle.style.strokeDashoffset = circumference;
+
+    window.addEventListener("scroll", () => {
+      const scrollTop = window.scrollY;
+      const docHeight = document.documentElement.scrollHeight - window.innerHeight;
+      const progress = scrollTop / docHeight;
+
+      progressCircle.style.strokeDashoffset =
+        circumference - progress * circumference;
+
+      if (scrollTop > 250) {
+        backToTop.classList.add("show");
+      } else {
+        backToTop.classList.remove("show");
+      }
+    });
+
+    backToTop.addEventListener("click", () => {
+      window.scrollTo({
+        top: 0,
+        behavior: "smooth"
+      });
+    });
+  </script>
+
+
+</body>
+
+</html>

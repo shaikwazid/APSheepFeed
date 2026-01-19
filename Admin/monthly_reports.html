@@ -1,0 +1,618 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>Admin Panel Layout</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <!-- Bootstrap 5 CSS -->
+    <link href="./assets/bootstrap/css/bootstrap.min.css" rel="stylesheet" />
+
+    <!-- Font Awesome (for icons) -->
+    <link
+      rel="stylesheet"
+      href="./assets/fontawesome/fontawesome-free-6.5.1-web/css/all.min.css"
+    />
+    <link rel="stylesheet" href="./assets/css/styles.css" />
+  </head>
+  <body>
+    <div class="layout-wrapper">
+      <!-- Sidebar -->
+      <aside class="sidebar">
+        <div class="sidebar-logo">
+          <i class="fa-solid fa-layer-group"></i>
+          <span class="brand-text">Admin Panel</span>
+        </div>
+
+        <nav class="sidebar-nav">
+          <!-- <div class="nav-section-title">Main</div> -->
+          <ul class="nav flex-column">
+            <li class="nav-item">
+              <a class="nav-link active" href="#">
+                <i class="fa-solid fa-gauge-high"></i>
+                <span class="nav-label">Dashboard</span>
+              </a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="dsbcu_staff_details.html">
+                <i class="fa-solid fa-users"></i>
+                <span class="nav-label">DSBCU-Staff-Details</span>
+              </a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="dsbcu.html">
+                <i class="fa-solid fa-users"></i>
+                <span class="nav-label">DSBCU</span>
+              </a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="psbcs.html">
+                <i class="fa-solid fa-box-open"></i>
+                <span class="nav-label">PSBCS</span>
+              </a>
+            </li>
+
+            <!-- Loan -->
+            <li class="nav-item">
+              <a
+                class="nav-link"
+                data-bs-toggle="collapse"
+                href="#loanMenu"
+                aria-expanded="false"
+              >
+                <i class="fa-solid fa-hand-holding"></i>
+                <span class="nav-label">Loan Module</span>
+                <i class="fa-solid fa-chevron-down chevron-icon ms-auto"></i>
+              </a>
+
+              <ul
+                class="collapse nav flex-column submenu"
+                id="loanMenu"
+                data-bs-parent="#mainMenu"
+              >
+                <li class="nav-item">
+                  <a
+                    class="nav-link d-flex align-items-center"
+                    data-bs-toggle="collapse"
+                    href="#CheckloanDemandt"
+                    aria-expanded="false"
+                  >
+                    <span class="nav-label">New Loans Module</span>
+                    <i
+                      class="fa-solid fa-chevron-down chevron-icon ms-auto"
+                    ></i>
+                  </a>
+
+                  <ul
+                    class="collapse nav flex-column submenu"
+                    id="CheckloanDemandt"
+                    data-bs-parent="#loanMenu"
+                  >
+                    <li class="nav-item">
+                      <a class="nav-link" href="check_ncdcd.html">DSBCU</a>
+                    </li>
+                    <li class="nav-item">
+                      <a class="nav-link" href="check_group_lending.html"
+                        >PSBCS
+                      </a>
+                    </li>
+                  </ul>
+                </li>  
+              <!-- Check Loan Demand -->
+                
+                
+                <li class="nav-item">
+                  <a
+                    class="nav-link d-flex align-items-center"
+                    data-bs-toggle="collapse"
+                    href="#CheckloanDemandt"
+                    aria-expanded="false"
+                  >
+                    <span class="nav-label">Check Loan Demand</span>
+                    <i
+                      class="fa-solid fa-chevron-down chevron-icon ms-auto"
+                    ></i>
+                  </a>
+
+                  <ul
+                    class="collapse nav flex-column submenu"
+                    id="CheckloanDemandt"
+                    data-bs-parent="#loanMenu"
+                  >
+                    <li class="nav-item">
+                      <a class="nav-link" href="check_ncdcd.html">NCDC</a>
+                    </li>
+                    <li class="nav-item">
+                      <a class="nav-link" href="check_group_lending.html"
+                        >Group lending
+                      </a>
+                    </li>
+                  </ul>
+                </li>
+
+                <!-- Loan Reports -->
+                <li class="nav-item">
+                  <a
+                    class="nav-link d-flex align-items-center"
+                    data-bs-toggle="collapse"
+                    href="#CalculateLoan"
+                    aria-expanded="false"
+                  >
+                    <span class="nav-label">Calculate Loan Demand</span>
+                    <i
+                      class="fa-solid fa-chevron-down chevron-icon ms-auto"
+                    ></i>
+                  </a>
+
+                  <ul
+                    class="collapse nav flex-column submenu"
+                    id="CalculateLoan"
+                    data-bs-parent="#loanMenu"
+                  >
+                    <li class="nav-item">
+                      <a class="nav-link" href="calculate_ncdc.html">NCDC</a>
+                    </li>
+                    <li class="nav-item">
+                      <a class="nav-link" href="calculate_group_lending.html"
+                        >Group lending
+                      </a>
+                    </li>
+                  </ul>
+                </li>
+              </ul>
+            </li>
+
+            <!-- Audit -->
+            <li class="nav-item">
+              <a
+                class="nav-link"
+                data-bs-toggle="collapse"
+                href="#Audit"
+                aria-expanded="false"
+              >
+                <i class="fa-regular fa-file-lines"></i>
+                <span class="nav-label">Audit Module</span>
+                <i class="fa-solid fa-chevron-down chevron-icon ms-auto"></i>
+              </a>
+
+              <ul
+                class="collapse nav flex-column submenu"
+                id="Audit"
+                data-bs-parent="#mainMenu"
+              >
+                <!--Audit DSBCU -->
+                <li class="nav-item">
+                  <a class="nav-link" href="audit_dsbcu.html"> DSBCU </a>
+                </li>
+
+                <!-- Audit PSBCS -->
+                <li class="nav-item">
+                  <a class="nav-link" href="audit_psbcs.html"> PSBCS </a>
+                </li>
+                   
+              </ul>
+            </li>
+
+          <!-- State Financial -->
+            <li class="nav-item">
+              <a class="nav-link" href="state_financial.html">
+                <i class="fa-solid fa-indian-rupee-sign"></i>
+                <span class="nav-label">State Financial Transactions Module</span>
+              </a>
+            </li>
+          <!-- DSBCU Assets -->
+            <li class="nav-item">
+              <a class="nav-link" href="dsbcu_assets.html">
+              <i class="fa-solid fa-boxes-stacked"></i>
+                <span class="nav-label">DSBCU Assets</span>
+              </a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="dsbcu_accounts.html">
+                <i class="fa-solid fa-receipt"></i>
+                <span class="nav-label">DSBCU-Accounts </span>
+              </a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="psbcs_accounts.html">
+               <i class="fa-solid fa-receipt"></i>
+                <span class="nav-label">PSBCS -Accounts </span>
+              </a>
+            </li>
+
+            
+            <!-- Elections -->
+            <li class="nav-item">
+              <a
+                class="nav-link"
+                data-bs-toggle="collapse"
+                href="#elections"
+                aria-expanded="false"
+              >
+                <i class="fa-regular fa-file-lines"></i>
+                <span class="nav-label">Elections Module</span>
+                <i class="fa-solid fa-chevron-down chevron-icon ms-auto"></i>
+              </a>
+
+              <ul
+                class="collapse nav flex-column submenu"
+                id="elections"
+                data-bs-parent="#mainMenu"
+              >
+                <!--elections DSBCU -->
+                <li class="nav-item">
+                  <a class="nav-link" href="elections_dsbcu.html"> DSBCU Elections </a>
+                </li>
+
+                <!-- elections PSBCS -->
+                <li class="nav-item">
+                  <a class="nav-link" href="elections_psbcs.html"> PSBCS Elections </a>
+                </li>
+              </ul>
+            </li>
+            <!-- Elections -->
+            <li class="nav-item">
+              <a
+                class="nav-link"
+                data-bs-toggle="collapse"
+                href="#reports"
+                aria-expanded="false"
+              >
+                <i class="fa-regular fa-file-lines"></i>
+                <span class="nav-label">Reports</span>
+                <i class="fa-solid fa-chevron-down chevron-icon ms-auto"></i>
+              </a>
+
+              <ul
+                class="collapse nav flex-column submenu"
+                id="reports"
+                data-bs-parent="#mainMenu"
+              >
+                <!--Reports DSBCU -->
+                <li class="nav-item">
+                  <a class="nav-link" href="monthly_reports.html"> Member Report </a>
+                </li>
+
+               
+              </ul>
+            </li>
+
+
+            
+
+             <!-- Website -->
+            <li class="nav-item">
+              <a
+                class="nav-link"
+                data-bs-toggle="collapse"
+                href="#home"
+                aria-expanded="false"
+              >
+                <i class="fa-regular fa-file-lines"></i>
+                <span class="nav-label">Home</span>
+                <i class="fa-solid fa-chevron-down chevron-icon ms-auto"></i>
+              </a>
+
+              <ul
+                class="collapse nav flex-column submenu"
+                id="home"
+                data-bs-parent="#mainMenu"
+              >
+                <!--Home Slider-->
+                <li class="nav-item">
+                  <a class="nav-link" href="home_slider.html"> Home sliders </a>
+                </li>
+
+                <!-- Announcements  -->
+                <li class="nav-item">
+                  <a class="nav-link" href="announcements.html"> Announcements </a>
+                </li>
+                <!-- Gallery  -->
+                <li class="nav-item">
+                  <a class="nav-link" href="gallery.html"> Gallery </a>
+                </li>
+                <!-- notifications  -->
+                <li class="nav-item">
+                  <a class="nav-link" href="notifications.html"> Notifications </a>
+                </li>
+              </ul>
+            </li>
+            <li class="nav-item">
+              <a
+                class="nav-link"
+                data-bs-toggle="collapse"
+                href="#aboutus"
+                aria-expanded="false"
+              >
+                <i class="fa-regular fa-file-lines"></i>
+                <span class="nav-label">About Us</span>
+                <i class="fa-solid fa-chevron-down chevron-icon ms-auto"></i>
+              </a>
+
+              <ul
+                class="collapse nav flex-column submenu"
+                id="aboutus"
+                data-bs-parent="#mainMenu"
+              >
+                <!--History-->
+                <li class="nav-item">
+                  <a class="nav-link" href="history.html"> History</a>
+                </li>
+
+                <!-- Laws  -->
+                <li class="nav-item">
+                  <a class="nav-link" href="bye_laws.html"> Bye Laws </a>
+                </li>
+                <!-- Directors  -->
+                <li class="nav-item">
+                  <a class="nav-link" href="board_directors.html"> Board of Directors </a>
+                </li>
+              </ul>
+            </li>
+
+              <!-- RTI -->
+            <li class="nav-item">
+              <a class="nav-link" href="rti.html">
+                 <i class="fa-regular fa-file-lines"></i>
+                <span class="nav-label">RTI</span>
+              </a>
+            </li>
+
+        <!-- Support -->
+             <li class="nav-item">
+              <a
+                class="nav-link"
+                data-bs-toggle="collapse"
+                href="#support"
+                aria-expanded="false"
+              >
+                <i class="fa-regular fa-file-lines"></i>
+                <span class="nav-label">Support</span>
+                <i class="fa-solid fa-chevron-down chevron-icon ms-auto"></i>
+              </a>
+
+              <ul
+                class="collapse nav flex-column submenu"
+                id="support"
+                data-bs-parent="#mainMenu"
+              >
+                <!--History-->
+                <li class="nav-item">
+                  <a class="nav-link" href="key_contacts.html"> Key Contacts</a>
+                </li>
+
+                <!-- Laws  -->
+                <li class="nav-item">
+                  <a class="nav-link" href="ed_vas.html"> ED & VAS (DSBCU’s)</a>
+                </li>
+                <!-- Directors  -->
+                <li class="nav-item">
+                  <a class="nav-link" href="contact_us.html"> Contact Us </a>
+                </li>
+              </ul>
+            </li>
+
+             <!-- Downloads -->
+            <li class="nav-item">
+              <a class="nav-link" href="downloads.html">
+                 <i class="fa-regular fa-file-lines"></i>
+                <span class="nav-label">Downloads</span>
+              </a>
+            </li>
+
+          </ul>
+        </nav>
+
+        <!-- <div class="sidebar-footer">
+        <span class="footer-text">v1.0.0</span>
+        <span class="badge bg-secondary">Beta</span>
+      </div> -->
+      </aside>
+
+      <!-- Backdrop for mobile -->
+      <div class="sidebar-backdrop"></div>
+
+      <!-- Main area -->
+      <div class="main">
+        <!-- Header -->
+        <header class="main-header">
+          <button
+            id="sidebarToggle"
+            class="btn btn-outline-warning btn-sm btn-toggle-sidebar"
+            type="button"
+          >
+            <i class="fa-solid fa-bars"></i>
+          </button>
+
+          <div class="main-header-title ms-auto">
+            <div>ANDHRA PRADESH</div>
+            <div>SHEEP & GOAT DEVELOPMENT CO-OPERATIVE FEDERATION LIMITED</div>
+          </div>
+
+          <div class="main-header-right">
+            <button
+              class="btn btn-sm btn-outline-warning d-none d-md-inline-flex"
+            >
+              <i class="fa-regular fa-bell"></i>
+            </button>
+            <div class="dropdown">
+              <button
+                class="btn btn-sm btn-light d-inline-flex align-items-center"
+                data-bs-toggle="dropdown"
+                type="button"
+              >
+                <span class="avatar-circle me-2">A</span>
+                <span class="d-none d-sm-inline">Admin</span>
+                <i class="fa-solid fa-chevron-down ms-1 small"></i>
+              </button>
+              <ul class="dropdown-menu dropdown-menu-end">
+                <li>
+                  <a class="dropdown-item" href="#">
+                    <i class="fa-regular fa-user me-2"></i>Profile
+                  </a>
+                </li>
+                <li>
+                  <a class="dropdown-item" href="#">
+                    <i class="fa-solid fa-sliders me-2"></i>Settings
+                  </a>
+                </li>
+                <li><hr class="dropdown-divider" /></li>
+                <li>
+                  <a class="dropdown-item text-danger" href="./login.html">
+                    <i class="fa-solid fa-arrow-right-from-bracket me-2"></i
+                    >Logout
+                  </a>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </header>
+
+        <!-- CONTENT -->
+        <main class="main-content">
+
+               <section class="filter-card" aria-labelledby="filters">
+
+                    <fieldset>
+                        <legend id="filters">Monthly Report</legend>
+                        <div class="card">
+                            <div class="card-body">
+                                <div class="row mb-4">
+                                    <div class="col-lg-3">
+                                        <label for="" class="form-label">District</label>
+                                        <select name="" id="" class="form-select">
+                                            <option value="0">Select</option>
+                                            <option value="1">xxxx</option>
+                                            <option value="2">xxxx</option>
+                                        </select>
+                                    </div>
+                                    <div class="col-lg-3 mt-4">
+                                        <button type="button" class="btn btn-warning text-white mt-2">
+                                        Search
+                                    </button>
+                                    </div>
+                                </div>
+
+                                <div class="table-responsive">
+                                    <table class="table" style="width:100%;">
+                                        <thead>
+                                            <tr>
+                                                <th>S.No.</th>
+                                                <th>District</th>
+                                                <th>SHG Id</th>
+                                                <th>SHG Name</th>
+                                                <th>SHG DOB</th>
+                                                <th>SHG Mobile No.</th>
+                                            </tr>
+                                        </thead>
+
+                                        <tbody>
+                                            <tr>
+                                                <td>1</td>
+                                                <td>xxxxxxxxxxx</td>
+                                                <td>xxxxxxxxxxx</td>
+                                                <td>xxxxxxxxxxx</td>
+                                                <td>xxxxxxxxxxx</td>
+                                                <td>xxxxxxxxxxx</td>
+                                               
+                                                
+                                            </tr>
+
+                                            
+
+                                            
+                                        </tbody>
+                                    </table>
+
+
+
+                                </div>
+                            </div>
+                            </div>
+                    </fieldset>
+                </section>
+        </main>
+      </div>
+    </div>
+
+    <script src="./assets/Jquery/jquery.min.js"></script>
+    <!-- Bootstrap JS (no jQuery required) -->
+    <script src="./assets/bootstrap/Js/bootstrap.bundle.min.js"></script>
+    <!-- <script src="./assets/bootstrap/Js/bootstrap.min.js"></script> -->
+    <!-- <script src="./assets/bootstrap/Js/popper.min.js"></script> -->
+
+    <!-- new_carousel  -->
+    <script src="./assets/owlcarousel/owl.carousel.min.js"></script>
+
+    <script>
+      document.addEventListener("DOMContentLoaded", function () {
+        const body = document.body;
+        const sidebarToggle = document.getElementById("sidebarToggle");
+        const sidebarBackdrop = document.querySelector(".sidebar-backdrop");
+        const navLinks = document.querySelectorAll(".sidebar .nav-link");
+        const collapses = document.querySelectorAll(".sidebar .collapse");
+
+        function isMobile() {
+          return window.innerWidth < 992;
+        }
+
+        function closeAllAccordions() {
+          collapses.forEach((collapse) => {
+            if (collapse.classList.contains("show")) {
+              collapse.classList.remove("show");
+            }
+          });
+
+          document
+            .querySelectorAll('.sidebar [data-bs-toggle="collapse"]')
+            .forEach((trigger) => {
+              trigger.setAttribute("aria-expanded", "false");
+            });
+        }
+
+        function closeMobileSidebar() {
+          body.classList.remove("sidebar-open");
+          closeAllAccordions();
+        }
+
+        sidebarToggle.addEventListener("click", function () {
+          if (isMobile()) {
+            body.classList.toggle("sidebar-open");
+
+            // If closing sidebar → close accordions
+            if (!body.classList.contains("sidebar-open")) {
+              closeAllAccordions();
+            }
+          } else {
+            body.classList.toggle("sidebar-collapsed");
+
+            // Always close accordions on desktop collapse
+            if (body.classList.contains("sidebar-collapsed")) {
+              closeAllAccordions();
+            }
+          }
+        });
+
+        // Close when clicking backdrop
+        sidebarBackdrop.addEventListener("click", closeMobileSidebar);
+
+        // Close sidebar when link clicked (mobile)
+        navLinks.forEach((link) => {
+          link.addEventListener("click", function () {
+            if (isMobile()) {
+              closeMobileSidebar();
+            }
+          });
+        });
+
+        // Cleanup on resize
+        window.addEventListener("resize", function () {
+          if (!isMobile()) {
+            body.classList.remove("sidebar-open");
+            closeAllAccordions();
+          }
+        });
+      });
+    </script>
+  </body>
+</html>
